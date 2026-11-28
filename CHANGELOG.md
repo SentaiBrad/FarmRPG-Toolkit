@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.58.4 (2026-11-28)
+- The farm: the seed order icon and the Farm Settings cog no longer squeeze the game's seed button ("Pumpkin (…").
+  They sit just outside it, and the button keeps its full width.
+
 ## 1.58.3 (2026-11-27)
 - The farm: the seed order is back, as the game's own. Left of the game's seed button, a small icon opens the game's
   Seed Display Order (Alphabetical or Growth Time); picking one changes your Farm Settings, exactly as saving them
