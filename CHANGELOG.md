@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.58.5 (2026-11-28)
+- My Kitchen: how many of each meal you have. In the "Cook All / Select a Meal" list, after the game's "(44)" (how
+  many you can cook): "Cat's Meow (44) | 123 / 5,354", lined up, red at your cap; the closed box keeps the game's own
+  label. Your counts are read when the Kitchen opens. A Food Enhancement setting turns it off.
+- My Kitchen's Toolkit part, laid out properly: on a wide screen, beside the meal menu in the empty space before GO,
+  two lines ("You have 334 / 5,354", then what the meal does and its ⓘ), so the page is no taller than the game's
+  own; on a phone, the same as a small card under the menu. Nothing of the game's moves. (A new core piece other pages
+  will use.)
+
 ## 1.58.4 (2026-11-28)
 - The farm: the seed order icon and the Farm Settings cog no longer squeeze the game's seed button ("Pumpkin (…").
   They sit just outside it, and the button keeps its full width.
