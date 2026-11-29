@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.59.1 (2026-11-28)
+- Library Hints (the Temple's "Something Strange") and Unlock Goals (a goal's item page that lists its parts): each
+  part's picture opens its item page, like every other item picture the Toolkit shows.
+- Meal Reminders: the Food button's once-a-second update now shares the Toolkit's one timer, and stops when no Food
+  button is on screen.
+- Debug report: "Toolkit pieces on this page" counts Cooking Help's and the farm's seed order and cog too. Its window
+  now says what the report holds: your farm's id and page names, no cookies or passwords.
+- Switching a feature off on the settings page stops it at once: it no longer redraws when your counts change, and
+  Cooking Help gives no more reminders, without reloading the game.
+- Faster counts after what you do, everywhere (one new core piece every feature shares): your counts are read the
+  moment an action's result can be read, not after a 3-second gap. A craft's mastery (and how many you have of it)
+  is read right after the game says the craft worked, instead of 2 seconds after your last craft; Harvest, Harvest
+  All and the Vat are noticed within a quarter of a second of the farm showing them, not up to 2.5 seconds later.
+  A tap while a read is on its way now gets a read of its own after it (that one could have left before your tap).
+  Quick taps in a row share reads (at most one a second, the last after your last tap). The Debug report shows them.
+- Fishing: a catch of several (Fish Food and the like, "Largemouth Bass (x3)") adds them all to your counts at once,
+  not 1 until the read a few seconds later; and your bait's count follows each catch exactly (the game's reply says
+  how many are left). A net's counts were already exact (checked against a real LN x10).
+- The Wishing Well's chips are underlined like every other link when your browser underlines links.
+- One set of colours: the warnings, "ready to claim", "you can finish" and the friendship bonuses use the Toolkit's
+  shared colours (the same look as before).
+
 ## 1.59.0 (2026-11-28)
 - Cooking Help (new), to make cooking easier to keep up with. Every time is the game's own, read from My Kitchen
   whenever it's open; the Toolkit never presses anything for you.
