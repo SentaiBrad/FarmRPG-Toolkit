@@ -17,6 +17,7 @@ Each feature below has the same parts:
 | [Friendship Gifts](#friendship-gifts) | Loves, likes and hates; XP per gift in mailboxes |
 | [Item Uses](#item-uses) | What an item is for and where to get it |
 | [Food Enhancement](#food-enhancement) | What each meal really does |
+| [Cooking Help](#cooking-help) | When to stir, taste and season, and reminders |
 | [Meal Reminders](#meal-reminders) | A "Food" button where a meal helps |
 | [Locksmith Rewards](#locksmith-rewards) | What your containers give |
 | [Flea Market](#flea-market) | Bundles, other sources, your counts |
@@ -99,6 +100,23 @@ section's name to fold it on every item. Each place links to its page in the gam
 the first time an item page needs it, then kept current from the counts the Toolkit already reads.
 
 ---
+
+## Cooking Help
+
+**Where:** My Kitchen, and reminders anywhere in the game.
+
+**What you see:** under the game's four buttons, when Collect All, Stir All, Taste All and Season All are next ready
+("Ready now", "in 12:30"), counting down; under each cooking oven, its next steps. Every time is the game's own, read
+from My Kitchen whenever it's open. The Toolkit never presses anything for you.
+
+Reminders when a step is ready (stir, taste, season, cooking done), each one: off, in the game (a Toolkit note,
+bottom right), a system notification, both, or a voice too. Tapping any of them opens My Kitchen. Picking a system
+notification asks your browser once. Reminders make no requests to the game.
+
+**Settings:**
+- My Kitchen: when each of the four buttons is next ready
+- My Kitchen: each oven's next steps
+- Reminder: Stir ready / Taste ready / Season ready / Cooking done (off, in game, system, both, voice + in game)
 
 ## Food Enhancement
 

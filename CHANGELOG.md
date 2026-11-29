@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.59.0 (2026-11-28)
+- Cooking Help (new), to make cooking easier to keep up with. Every time is the game's own, read from My Kitchen
+  whenever it's open; the Toolkit never presses anything for you.
+  - In My Kitchen, under the game's four buttons: when Collect All, Stir All, Taste All and Season All are next ready
+    ("Ready now", "in 12:30"), counting down. Under each cooking oven: its next steps.
+  - Reminders when a step is ready, chosen per step (stir, taste, season, cooking done): in the game (a Toolkit note,
+    bottom right), a system notification, both, or a voice too. Tapping any of them opens My Kitchen. Off until you
+    choose; picking a system notification asks your browser once. Reminders make no requests to the game.
+- Food Enhancement, My Kitchen: while a stir now would end a taste or season timer (a stir takes 10% off the
+  remaining cook time; the Library's Cooking page), the card beside the menu says so, with the ovens. A setting turns
+  it off.
+
 ## 1.58.5 (2026-11-28)
 - My Kitchen: how many of each meal you have. In the "Cook All / Select a Meal" list, after the game's "(44)" (how
   many you can cook): "Cat's Meow (44) | 123 / 5,354", lined up, red at your cap; the closed box keeps the game's own

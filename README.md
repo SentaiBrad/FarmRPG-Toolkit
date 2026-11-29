@@ -28,6 +28,7 @@ Every feature in detail (where it shows, what you see, its settings, where its d
 - **Friendship Gifts**: loves, likes and hates on Friendship Levels; the XP each gift gives in mailboxes.
 - **Item Uses**: what an item is for and where to get it, on its page.
 - **Food Enhancement**: what each meal really does and how long it lasts.
+- **Cooking Help**: when to stir, taste and season in My Kitchen, and reminders that open it.
 - **Meal Reminders**: a "Food" button on pages where a meal helps, with what's running.
 - **Locksmith Rewards**: what your containers give, and what containers in shops hold.
 - **Flea Market**: bundles first, where else the hourly items come from, and your counts.
