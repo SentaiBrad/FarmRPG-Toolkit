@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.59.2 (2026-11-29)
+- Your counts while you play, rebuilt to follow the game's own replies (FRPG HUD's approach, written the Toolkit's
+  way). No more "about":
+  - Exploring: every find counts (a plain explore shows each find as a bare picture; until now those added nothing
+    until the next read). A greyed-out find means you're at your cap: the count is set to your cap.
+  - Craftworks: worked out only when something it uses changed, with your Resource Saver (read from the Workshop),
+    never past your cap, and shown as a plain count. One read 10 seconds after you stop exploring or fishing
+    corrects any rounding (was a read 3 seconds after each pause, and every 10 seconds while counts said "about").
+  - Also from the game's replies: selling (one item, Steak Kabobs, Steaks), crafting, eating and using items, Apples
+    and Orange Juice, opening containers, giving in a mailbox, the Wishing Well, the Wheel of Borgen, rewards and the
+    beach ball. Selling all your fish and finishing a Help Request are followed by a read.
+  - From pages as they open: each craft's count on the Workshop, each container's on the Locksmith, each item's in
+    a mailbox, and the Craftworks page.
+  - Nothing new is requested from the game for any of this.
+
 ## 1.59.1 (2026-11-28)
 - Library Hints (the Temple's "Something Strange") and Unlock Goals (a goal's item page that lists its parts): each
   part's picture opens its item page, like every other item picture the Toolkit shows.

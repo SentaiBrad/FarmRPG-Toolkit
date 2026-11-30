@@ -358,12 +358,16 @@ Well Tips, Murky WW and WW Drops Table (the list comes from the Library's own in
 under "Feed Fish".
 
 **What you see:** everything that place gives, in the game's own order, with your count "have / cap", red at your
-cap. Each item links to its page. Counts go up with every explore or catch (what the game says you found) and are
-read a few seconds after your last one, so they're always the game's own.
+cap. Each item links to its page. Counts change with every explore or catch, from what the game's reply says you
+found, and your inventory is read 10 seconds after your last one.
 
 Your Craftworks crafts on the game's side while you play, and the game doesn't say what it used. Once you've opened
-your Craftworks page, the Toolkit works out what it would have used and made; those counts show "about" (why in the
-tooltip) until your inventory is read again, every 10 seconds while you keep going and a few seconds after you stop.
+your Craftworks page, the Toolkit works out what it used and made (with your Resource Saver, as the Workshop states
+it) and shows those counts plainly; the read after you stop corrects any rounding.
+
+The same counts follow everything else the game replies to as you play: selling, crafting, eating, using and giving
+items, opening containers, the Wishing Well, the Wheel of Borgen, rewards and the beach ball. Pages that show your
+counts (the Workshop, the Locksmith, a mailbox, the Craftworks page) update them whenever they open.
 
 At a fishing spot, the card's title line has a "Sell Unlocked Fish from (the place)" button: the game's Sell Unlocked
 Fish for that place only. It sells only fish, only ones the place's info page shows unlocked (read again the moment
