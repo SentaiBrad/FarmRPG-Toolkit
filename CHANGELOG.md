@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.59.3 (2026-11-30)
+- Tidying, nothing new to see:
+  - "Exploring Counts" is now "Place Counts" (it covers fishing spots too). Your settings for it, and for the
+    Toolkit Menu, carry over.
+  - Mastery's description no longer says nothing is fetched: after a craft, that item's page is read once.
+  - The unused floating Toolkit panel is removed.
+  - Everything the Toolkit does on a clock shares one timer, which stops when nothing needs it (the check for a meal
+    running out was the last one on its own).
+  - The Workshop's Resource Saver line is read only when the page is drawn again, not at every page check.
+  - Debug report: "Toolkit pieces on this page" comes from the features themselves.
+
 ## 1.59.2 (2026-11-29)
 - Your counts while you play, rebuilt to follow the game's own replies (FRPG HUD's approach, written the Toolkit's
   way). No more "about":

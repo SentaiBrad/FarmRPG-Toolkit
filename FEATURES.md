@@ -30,7 +30,7 @@ Each feature below has the same parts:
 | [Library Hints](#library-hints) | What a hinted secret is |
 | [Quiz Answers](#quiz-answers) | The answer to each quiz question |
 | [Wishing Well](#wishing-well) | What a toss can give, and the chances |
-| [Exploring Counts](#exploring-counts) | Your counts of what a place gives, while you explore |
+| [Place Counts](#place-counts) | Your counts of what a place gives, while you explore or fish |
 | [buddy.farm Links](#buddyfarm-links) | buddy.farm for every place, quest, pet and townsfolk |
 | [Enter for Yes](#enter-for-yes) | Enter presses Yes in the game's Yes / Cancel popups |
 | [Toolkit Menu](#toolkit-menu) | Data check, shortcuts, Settings, Debug |
@@ -247,7 +247,7 @@ the game's tier group (its name in the tooltip). An item the game gives no maste
 - On the farm (the line under the seed menu; needs Crop Amounts)
 - An item page's Crafting Recipe (each ingredient)
 
-**Data:** the Mastery page and item pages when you open them (nothing is fetched).
+**Data:** the Mastery page and item pages when you open them, and the item's page read once right after you craft it.
 
 ---
 
@@ -352,7 +352,7 @@ Well Tips, Murky WW and WW Drops Table (the list comes from the Library's own in
 
 ---
 
-## Exploring Counts
+## Place Counts
 
 **Where:** an exploring place's screen (the one with Continue), under the game's buttons, and a fishing spot's screen,
 under "Feed Fish".
