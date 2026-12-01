@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.59.4 (2026-11-30)
+- My Kitchen: the closed meal menu showed two names on top of each other, the one you picked and an older one
+  (since 1.58.5: the Toolkit's card beside the menu made the label over the menu get drawn twice). Now one label, and
+  it follows your pick; a leftover copy from before is cleaned up when the Kitchen opens.
+
 ## 1.59.3 (2026-11-30)
 - Tidying, nothing new to see:
   - "Exploring Counts" is now "Place Counts" (it covers fishing spots too). Your settings for it, and for the
