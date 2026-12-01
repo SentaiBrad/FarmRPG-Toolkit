@@ -31,6 +31,7 @@ Each feature below has the same parts:
 | [Quiz Answers](#quiz-answers) | The answer to each quiz question |
 | [Wishing Well](#wishing-well) | What a toss can give, and the chances |
 | [Place Counts](#place-counts) | Your counts of what a place gives, while you explore or fish |
+| [Compact Buttons](#compact-buttons) | Shorter game buttons on a wide screen |
 | [buddy.farm Links](#buddyfarm-links) | buddy.farm for every place, quest, pet and townsfolk |
 | [Enter for Yes](#enter-for-yes) | Enter presses Yes in the game's Yes / Cancel popups |
 | [Toolkit Menu](#toolkit-menu) | Data check, shortcuts, Settings, Debug |
@@ -381,7 +382,23 @@ you tap), and never anything locked. The game's own Yes / Cancel question lists 
 
 **Data:** the place's own info page ("Things found here"), read when you open it; in the background only the first
 time you visit a place, at the start of a new month, or when you find something not on its list (an event item).
-Your counts: your inventory, read when you open the place and a few seconds after you stop exploring.
+Your counts: your inventory, read when you open the place and 10 seconds after you stop exploring or fishing; in
+between, the game's own replies.
+
+---
+
+## Compact Buttons
+
+**Where:** a fishing spot's screen, on a screen wider than a phone.
+
+**What you see:** the game's big buttons are shorter (48px instead of 60 and more), so more of the page fits: Sell
+Unlocked Fish, Large Net and LN x10 share a row with Feed Fish. Every button stays, does the same thing and keeps its
+colour and words. On a phone nothing changes.
+
+**Settings:**
+- Fishing: Sell Unlocked Fish, Large Net, LN x10 and Feed Fish in one row
+
+**Data:** none; it only changes how the game's own buttons are laid out.
 
 ---
 

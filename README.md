@@ -42,21 +42,26 @@ Every feature in detail (where it shows, what you see, its settings, where its d
 - **Quiz Answers**: the right answer under each Schoolhouse quiz question, folded until you open it.
 - **Wishing Well**: what a toss of the item you picked can give, and the chance of each.
 - **Place Counts**: your counts of what a place gives, under its explore buttons and at fishing spots.
+- **Compact Buttons**: shorter game buttons on a wide screen, so more of the page fits (fishing so far).
 - **buddy.farm Links**: a small buddy.farm button after every place, quest, pet and townsfolk, and on their pages.
+- **Enter for Yes**: with a keyboard, Enter presses Yes in the game's Yes / Cancel popups.
 - **Toolkit Menu**: the Data check, shortcuts, Settings and Debug, at the bottom of the left menu.
 
 On phones, tap the Toolkit's dotted text (or hold a link) to see its tooltip.
 
 ## How it treats the game
 
-- **No automation.** Nothing runs on its own or chains actions together.
+- **No automation.** Nothing runs on its own. The one button that acts for you, "Sell Unlocked Fish from (a place)",
+  asks first, then sends the game's own sale for each unlocked fish from that place.
 - **Gold perks stay worth buying.** Features help players without a perk but never replace it, and add to it for
   players who own it.
 - **Gentle on the server.** Nothing is read on a timer. The Toolkit reads what's on pages you open yourself, and the
-  Data check tells you which page to open when something hasn't been seen. A background read happens only right
-  after an action that changed your counts (one inventory read after Harvest All), when a page that shows your counts
-  opens, or the first time something is needed (your Museum, once; a place's info page the first time you explore there,
-  then once a month or when you find something new there), one request at a time. Item pages read buddy.farm,
+  Data check tells you which page to open when something hasn't been seen. Your counts follow the game's own replies
+  as you play, which costs nothing. A background read happens only right after an action that changed something the
+  reply doesn't say (one inventory read after Harvest All, an item's page after you craft it, once 10 seconds after
+  you stop exploring or fishing), when a page that shows your counts opens, or the first time something is needed
+  (your Museum, once; a new poll's title, once; a place's info page the first time you explore there, then once a
+  month or when you find something new there), one request at a time. Item pages read buddy.farm,
   not the game's server.
 - **Plays well with others.** Needs no other script (FRPG HUD and the like). No page globals, no wrapping of the
   game's network calls; every id, class and saved setting starts with `frx`. Follows the game's dark and light mode.
