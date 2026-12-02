@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.59.5 (2026-12-01)
+- December's new content (game update 682) is in the Toolkit's data: Holiday Cheer Bundle 02, Voucher Bag 01 and
+  White Elephant Bag (what each gives, on the Locksmith and in shops), Warm Hat, Warm Sweater, Warm Socks, Letter to
+  North Pole and the White Elephant Buddy Doll, and the new quests (Paws To Write A Letter, Pining for Pumpkin, Last
+  Minute Turkey), plus the Library's changed pages.
+- Locksmith: a grab bag gives one random thing per bag, as the game's own item page says ("gives one of the
+  following rewards"). Since 1.49.0 the Toolkit counted one pick per thing on its list instead ("Gives 7 random
+  picks" for Grab Bag 01; the new White Elephant Bag, with 108 things on its list, would have said 108). The line
+  is shorter too: "Gives one of …", and with more in the amount box, "7 give 7 picks, each one of …".
+- Locksmith, wider than a phone: a container's items are easier to read. The first stays after "Gives"; the rest
+  sit in columns beside it and the game's own lines (each column as wide as its items, every name shown) instead of
+  one long line that hid the names when it ran out of room. Nothing of the game's moves. On a phone, all the items
+  stay together on the one line, as before.
+
 ## 1.59.4 (2026-11-30)
 - My Kitchen: the closed meal menu showed two names on top of each other, the one you picked and an older one
   (since 1.58.5: the Toolkit's card beside the menu made the label over the menu get drawn twice). Now one label, and

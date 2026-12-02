@@ -170,7 +170,7 @@ Meals perk, eat from the list ("Eat · 461"); the game still asks before eating.
 **Settings:**
 - Totals at the top (tap one to filter the list)
 - A line under each container saying what the amount in its box gives (red when it's more than you have)
-- What grab bags can give (random picks)
+- What grab bags can give (one random pick per bag)
 - On a container's item page: what all of yours give
 - In shops: what a container on sale holds, and its worth at Flea Market prices
 - The Void Bag popup list, and its number of columns
