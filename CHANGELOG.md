@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.60.1 (2026-12-01)
+- Links that open a new tab (Details in Settings, buddy.farm) did nothing when clicked: the game caught the click.
+  They open again.
+
 ## 1.60.0 (2026-12-01)
 - How to unlock (Unlock Goals): a page for each unlock the Toolkit knows (the Sinking Swamp, Gary's Crushroom, the
   House of Cards, the Cursed Effigy's chamber), laid out like a Library page, with every part folded so nothing is
