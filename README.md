@@ -1,7 +1,16 @@
-# FarmRPG Toolkit
+# FarmRPG Toolkit: an overhaul for Farm RPG (farmrpg.com)
 
-A userscript for [Farm RPG](https://farmrpg.com/) that adds helpful information and shortcuts to the game's own
-pages. It never plays the game for you: every button is at most one game action, done through the game's own controls.
+[![Install](https://img.shields.io/badge/Install-FarmRPG%20Toolkit-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/SentaiBrad/FarmRPG-Toolkit/main/farmrpg-toolkit.user.js)
+[![Tampermonkey](https://img.shields.io/badge/Tampermonkey-supported-00485b)](https://www.tampermonkey.net/)
+[![Violentmonkey](https://img.shields.io/badge/Violentmonkey-supported-1e1e1e)](https://violentmonkey.github.io/)
+[![Mobile](https://img.shields.io/badge/Firefox%20for%20Android-works-ff7139)](#install)
+[![Last commit](https://img.shields.io/github/last-commit/SentaiBrad/FarmRPG-Toolkit)](CHANGELOG.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+**FarmRPG Toolkit** is a free, open-source userscript for [Farm RPG](https://farmrpg.com/) (farmrpg.com), the
+text-based farming MMO set in Redbrook. It adds helpful information and shortcuts to the game's own pages: friendship
+gifts and XP, meal effects, item uses, crop amounts, the Flea Market, the Temple, mastery, mining, quiz answers and more.
+It never plays the game for you: every button is at most one game action, done through the game's own controls.
 
 Works in **Tampermonkey** and **Violentmonkey**, on desktop and on mobile browsers that support them (for example
 Firefox for Android).
@@ -23,7 +32,7 @@ or off there.
 ## Features
 
 Every feature in detail (where it shows, what you see, its settings, where its data comes from):
-**[FEATURES.md](FEATURES.md)**.
+**[FEATURES.md](FEATURES.md)**. What changed in each version: **[CHANGELOG.md](CHANGELOG.md)**.
 
 - **Friendship Gifts**: loves, likes and hates on Friendship Levels; the XP each gift gives in mailboxes.
 - **Item Uses**: what an item is for and where to get it, on its page.
@@ -65,6 +74,21 @@ On phones, tap the Toolkit's dotted text (or hold a link) to see its tooltip.
   not the game's server.
 - **Plays well with others.** Needs no other script (FRPG HUD and the like). No page globals, no wrapping of the
   game's network calls; every id, class and saved setting starts with `frx`. Follows the game's dark and light mode.
+
+## FAQ
+
+**Is this a Farm RPG bot?**
+No. Farm RPG's rules ban bots and scripts that play the game for you, and the Toolkit doesn't: it only shows
+information and shortcuts on the pages you open. See [How it treats the game](#how-it-treats-the-game).
+
+**Does it work on my phone?**
+Yes, in a mobile browser that runs Tampermonkey or Violentmonkey, such as Firefox for Android.
+
+**Does it need FRPG HUD or another script?**
+No. It works on its own, and alongside other Farm RPG scripts.
+
+**How do I update it?**
+Your script manager checks for updates on its own. To check now, use its own update check.
 
 ## Credits
 
