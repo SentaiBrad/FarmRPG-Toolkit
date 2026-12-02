@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.60.0 (2026-12-01)
+- How to unlock (Unlock Goals): a page for each unlock the Toolkit knows (the Sinking Swamp, Gary's Crushroom, the
+  House of Cards, the Cursed Effigy's chamber), laid out like a Library page, with every part folded so nothing is
+  spoiled until you tap it.
+  - Each part's label says what kind of thing it is and your progress: your count of what it costs ("761 / 5,000
+    Ancient Coin"), where you are in its questline ("You're on part 5 of 15"), a Help Request total, or "✓ Have".
+  - A part that needs another unlock (Piece 30 is found in Gary's Crushroom) opens that unlock's own page; Back
+    returns with what you had open still open.
+  - Copy all steps, or Download them as a .txt file: plain text for Notepad, a box per part, your counts, nested
+    unlocks indented.
+  - Where: a "How to unlock" button in Town on a locked place's row, a "Not unlocked yet:" line under Explore and Go
+    Fishing (the game doesn't list places you haven't opened), and on a locked place's own page.
+  - Nothing is fetched: it uses your counts, Help Requests and the Library's words the Toolkit already has.
+
 ## 1.59.6 (2026-12-01)
 - Opening containers at the Locksmith: the game's new results box (update 682: one row per item, "Ladder ×1") is
   read for your counts. Before, items whose picture there isn't their usual one (Gold Cucumber, Runestone 11) were

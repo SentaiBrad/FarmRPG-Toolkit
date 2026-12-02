@@ -294,17 +294,24 @@ the game's tier group (its name in the tooltip). An item the game gives no maste
 ## Unlock Goals
 
 **Where:** item pages, shops and Town, for account unlocks: the Swamp Puzzle's pieces, the Cursed Effigy, House of
-Cards, Gary's Crushroom.
+Cards, Gary's Crushroom. "How to unlock" buttons in Town, under Explore and Go Fishing ("Not unlocked yet:") and on a
+locked place's own page.
 
 **What you see:** where each part comes from, with links, and your next step with your progress (which quest of a
 questline you're on, whether a shop has it this week, what has to be unlocked first).
+
+**How to unlock:** a page laid out like a Library page, every part folded so nothing is spoiled until you tap it.
+Each part's label shows your progress (your count, the questline part you're on, or ✓ Have). A part that needs
+another unlock opens that unlock's own page, with a trail at the top and Back. Copy all steps, or Download them as a
+.txt file.
 
 **Settings:**
 - Full next steps (off: just where each part comes from, with links)
 - On the goal's item page (e.g. Swamp Puzzle)
 - On a part's item page (e.g. Piece 04)
 - In shops (Borgen Mercantile, Borgen's Camp, Flea Market)
-- In Town: what opens a place that's still locked (e.g. House of Cards)
+- In Town: a "How to unlock" button on a place that's still locked (e.g. House of Cards)
+- Under Explore and Go Fishing, and on a locked place's page: "How to unlock" buttons
 
 **Data:** the Library, buddy.farm (quests) and the pages you open.
 
