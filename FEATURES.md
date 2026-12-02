@@ -159,13 +159,13 @@ Meals perk, eat from the list ("Eat · 461"); the game still asks before eating.
 
 **What you see:**
 - **Locksmith:** totals of the gold and valuable items your containers give (tap one to filter the list), and a line
-  under each container saying what the amount in its box gives (red when it's more than you have). Every item is
-  listed, on one line: when the names don't fit, it shows pictures and amounts, with each name in its tooltip. An
+  under each container saying what the amount in its box gives (red when it's more than you have). A grab bag gives
+  one random pick per bag. On a wide screen the first item sits after "Gives" and the rest in columns beside the
+  game's own lines; on a phone they're all on one line, showing pictures and amounts when the names don't fit. An
   item turns red when what the container gives would take you over your cap. Ancient Coins say where opening leaves
   you against your cap ("500 → 1,728 / 5,078").
 - **A container's item page:** what all of yours give.
 - **Shops:** what a container on sale holds and its worth at Flea Market prices.
-- **After opening many Void Bags:** the game's popup of pictures lists each item once, with its name and amount.
 
 **Settings:**
 - Totals at the top (tap one to filter the list)
@@ -173,7 +173,6 @@ Meals perk, eat from the list ("Eat · 461"); the game still asks before eating.
 - What grab bags can give (one random pick per bag)
 - On a container's item page: what all of yours give
 - In shops: what a container on sale holds, and its worth at Flea Market prices
-- The Void Bag popup list, and its number of columns
 
 **Data:** buddy.farm (Locksmith contents) and the shops you open.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.59.6 (2026-12-01)
+- Opening containers at the Locksmith: the game's new results box (update 682: one row per item, "Ladder ×1") is
+  read for your counts. Before, items whose picture there isn't their usual one (Gold Cucumber, Runestone 11) were
+  missed until the next read. Checked against a real 10 Void Bag opening.
+- Locksmith Rewards: its rewrite of the popup after opening many Void Bags (and the option for its columns) is gone:
+  the game's new results box already lists each item once with its name and amount.
+
 ## 1.59.5 (2026-12-01)
 - December's new content (game update 682) is in the Toolkit's data: Holiday Cheer Bundle 02, Voucher Bag 01 and
   White Elephant Bag (what each gives, on the Locksmith and in shops), Warm Hat, Warm Sweater, Warm Socks, Letter to
