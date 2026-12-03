@@ -1820,8 +1820,18 @@ const WELL_LIBRARY = ["Wishing Well","WW Wants","Wishing Well Curios","Wishing W
     if (!sel || !sel.value) return;
     const value = sel.value;
     saveFarmSetting('seed_order', value)
-      .then(() => { if (window.mainView) window.mainView.router.refreshPage(); })
+      .then(() => {
+        // Reload the page that's on screen by its own address: refreshPage() reloads view.url, which can be another page's.
+        const view = window.mainView;
+        if (!view) return;
+        const url = (view.activePage && view.activePage.url) || view.url;
+        if (url && url.indexOf('#') !== 0) view.router.load({ url, reload: true, ignoreCache: true });
+        else view.router.refreshPage();
+      })
       .catch((err) => { problem(err, 'Changing the Seed Display Order failed'); window.myApp.alert(`Couldn't change the Seed Display Order: ${esc(err.message)}`, 'Sorry!'); });
+  }, true);
+  window.addEventListener('click', (e) => { // the tap opens the order menu and nothing else: the game never sees it
+    if (e.target.closest && e.target.closest('.frx-seed-order')) e.stopPropagation();
   }, true);
   let cooking = store.get('cooking', null);
   const cookingListeners = [];
