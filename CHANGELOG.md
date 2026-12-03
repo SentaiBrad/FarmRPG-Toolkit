@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.60.3 (2026-12-03)
+- Locksmith Rewards: a long list of what a container gives (White Elephant Bag's 107 items) was cut off at the
+  bottom of its row. A list too long for its row now shows what fits and "+ N more", which opens the rest ("Show
+  fewer" folds it again).
+- Crop Amounts: the seed sort button (next to "Select Seeds" on the farm and the Grape Juice Vat) sent you back a
+  page; it opens its list again.
+- After a Craft (and other actions that redraw the page), the page no longer moves down a little, mostly seen on
+  phones: the Toolkit's lines going back in pushed it by their height (55-66px measured on the Workshop).
+- Going Back to a page the Toolkit adds lines to (Friendship Levels from a mailbox, and others) put you at a
+  different spot than you left, mostly on phones. The link you tapped is now back where it was.
+- On a phone, a long Toolkit line no longer runs under the game's button beside it (a mailbox's "+330 XP each,
+  +392,700 for 1,190 → Lv 50 ..." under Give): it wraps.
+- Two Toolkit notes on one page (Mastery's note and "More: Library · buddy.farm", or an item's Loves and Likes
+  note) could end up sharing one spot, one replacing or removing the other. Each now keeps its own.
+- Temple of Reward: after your inventory was read while the list was open, a reward's Unlock Goals tag and the
+  Secret Chains summary could disappear (the Toolkit's own line under the name was read back as part of the name).
+- Meal Reminders: on a tight top bar the Food button was redrawn every second while a meal ran, so a tap on it
+  could be lost. It's only redrawn when it changes.
+- Reminders: a reminder that came due while its feature was switched off kept the Toolkit's timer running twice a
+  second. It's dropped.
+- Grape Juice Vat: the seed you picked wasn't kept when your count of it was 1,000 or more.
+- Farm: a failed Seed Display Order change puts the menu back on the order the game still has.
+- Cooking Help's reminder menus, the Locksmith's "All N give" line on an item page and other small pieces now go
+  through the Toolkit's shared code, like the rest.
+- Crop Amounts: the line under the seed menu follows the style guide: the Toolkit tag first, note-sized text, and
+  only the number in red in "about 536 would go over your cap".
+
 ## 1.60.2 (2026-12-02)
 - How to unlock, Copy all steps: a part that needs an unlock whose steps are already listed (Piece 30 and Gary's
   Crushroom) now says where they are ("its steps are under Piece 12 above") instead of repeating the first one.

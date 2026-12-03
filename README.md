@@ -38,6 +38,10 @@ Every part can be switched off, and it never plays the game for you: nothing hap
    Your script manager opens the script and offers to install it.
 3. Reload Farm RPG.
 
+**On a phone, add Farm RPG to your home screen.** In Firefox for Android, open the game, tap the menu (⋮) and
+choose **Add to Home screen**. Opened from that icon, the game runs like an app: Firefox's address bar and toolbar
+are gone, so you get more of the screen, and the Toolkit works the same.
+
 Updates arrive on their own through your script manager. Every feature, and each part of it, can be switched on or
 off: **My Settings > FarmRPG Toolkit**, or the **Toolkit** bar (the compass) at the bottom of the left menu.
 
