@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.60.2 (2026-12-02)
+- How to unlock, Copy all steps: a part that needs an unlock whose steps are already listed (Piece 30 and Gary's
+  Crushroom) now says where they are ("its steps are under Piece 12 above") instead of repeating the first one.
+
 ## 1.60.1 (2026-12-01)
 - Links that open a new tab (Details in Settings, buddy.farm) did nothing when clicked: the game caught the click.
   They open again.
