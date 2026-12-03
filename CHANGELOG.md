@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.60.2 (2026-12-02)
+- Pet Items: tapping "Sort: Over max first" sent you back a page instead of sorting: the game took the tap as a
+  link. It sorts again. The Locksmith's tap-to-filter totals and the Temple's amount chips got the same guard.
+
 ## 1.60.1 (2026-12-01)
 - Links that open a new tab (Details in Settings, buddy.farm) did nothing when clicked: the game caught the click.
   They open again.
