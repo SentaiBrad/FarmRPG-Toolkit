@@ -27,6 +27,7 @@ Each feature below has the same parts:
 | [Crop Amounts](#crop-amounts) | What a planting gives, grow times, counts |
 | [Mining](#mining) | Next reward floors and charms |
 | [Unlock Goals](#unlock-goals) | Where each part of an unlock comes from |
+| [Adventure Guide](#adventure-guide) | Pick an ending of a Redbrook Adventure and see which choice to press |
 | [Library Hints](#library-hints) | What a hinted secret is |
 | [Quiz Answers](#quiz-answers) | The answer to each quiz question |
 | [Wishing Well](#wishing-well) | What a toss can give, and the chances |
@@ -316,6 +317,38 @@ another unlock opens that unlock's own page, with a trail at the top and Back. C
 - Under Explore and Go Fishing, and on a locked place's page: "How to unlock" buttons
 
 **Data:** the Library, buddy.farm (quests) and the pages you open.
+
+---
+
+## Adventure Guide
+
+**Where:** Redbrook Adventures: an adventure's own page, and each step of its story.
+
+**What you see:**
+- On the adventure's page, under the game's "Story Progress": "Ending guide: off", and a folded list of every ending
+  the Library gives (folded so nothing is spoiled). Each ending shows how many steps it takes, the Library's own
+  warnings (what to do first, what you need to carry) and its rewards behind a second fold. A reward an unlock needs
+  (the Cursed Effigy's head and body, in The Temple of Fate) is shown outside the fold with a "How to unlock" button.
+- "Guide me" on an ending turns the guide on. Then, on each step of the story, a line says the guide is on, which
+  ending and which step you're at, and the choice to press is tinted and carries "➜ Step 2 of 4".
+- Nothing is pressed for you, and nothing is guessed. A choice is marked only when its words are the Library's step
+  exactly. When they aren't, the line says what the Library's next step is and marks nothing; "I've done this step"
+  moves the guide on.
+- What the Library says at a step is shown at that step ("do not pick up trout", "a special action is needed here").
+- Press a different choice and the guide says so and stops marking: "I'm back at step 5" starts it again once you've
+  walked back, or the adventure's page starts the story over.
+- The Temple of Fate changes with the Cursed Effigy Head in your inventory: the guide uses the Library's directions
+  for what you have, and says which.
+- An ending you reach with every step pressed as marked is ticked on the adventure's page ("finished with the
+  guide", with the date). The game itself only says how many endings you've reached, not which.
+
+**Settings:**
+- Each ending's rewards, folded
+- Rewards an unlock needs, shown outside the fold (with Unlock Goals on)
+
+**Data:** the Library's page for each adventure, and two things those pages link: a players' spreadsheet with Buddy's
+Adventure in the game's own words, and the map for Eggstra Special Egg Hunt (its table of directions). Your place in
+a story comes from the pages you open; nothing is requested.
 
 ---
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.61.0 (2026-12-03)
+- New feature, Adventure Guide, for Redbrook Adventures. An adventure's page lists every ending the Library gives
+  (folded, so nothing is spoiled): how many steps it takes, the Library's warnings and its rewards. "Guide me" on an
+  ending turns the guide on, and each step of the story then marks the choice to press ("➜ Step 2 of 4"). Nothing is
+  pressed for you, and a choice is marked only when its words are the Library's step exactly; otherwise the guide
+  says what the Library says and marks nothing. It tells you when you've left the path, and ticks an ending you
+  finish with it. The Temple of Fate's two sets of directions (with and without the Cursed Effigy Head) are picked
+  from your inventory.
+- Unlock Goals: the Cursed Effigy's head and body, found in The Temple of Fate, link to that adventure's page (with
+  Adventure Guide on) instead of the Library.
+- Debug report: the guide's state and the last 40 story steps opened (each step's choices as the game words them),
+  so a step the Library words differently can be corrected.
+
 ## 1.60.5 (2026-12-03)
 - Item pages: the labels on the Toolkit's cards ("Uses:", "Where to get it:", "What it does:" and a meal's "Real
   effect:") are grey like the Toolkit's other labels, instead of green. Green is kept for things that are good or
