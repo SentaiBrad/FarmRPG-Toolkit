@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.60.5 (2026-12-03)
+- Item pages: the labels on the Toolkit's cards ("Uses:", "Where to get it:", "What it does:" and a meal's "Real
+  effect:") are grey like the Toolkit's other labels, instead of green. Green is kept for things that are good or
+  running.
+
 ## 1.60.4 (2026-12-03)
 - Friendship Gifts: a mailbox's "Perks not seen yet, so XP may be off" (and the like) is no longer grey; it says
   whether the XP can be trusted.
