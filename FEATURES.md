@@ -248,6 +248,8 @@ the game's tier group (its name in the tooltip). An item the game gives no maste
 - An item page's Crafting Recipe (each ingredient)
 
 **Data:** the Mastery page and item pages when you open them, and the item's page read once right after you craft it.
+Between those, what the game's replies show you got (exploring, fishing, your Craftworks, containers, rewards) is
+added as you play, with Mushroom Stew's +10% while it runs; no requests are made for it. Harvests aren't added.
 
 ---
 

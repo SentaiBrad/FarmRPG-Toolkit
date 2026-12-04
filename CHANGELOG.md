@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.60.4 (2026-12-03)
+- Friendship Gifts: a mailbox's "Perks not seen yet, so XP may be off" (and the like) is no longer grey; it says
+  whether the XP can be trusted.
+- Mastery keeps up while you play. What you get from exploring, fishing, crafting, your Craftworks, containers
+  and rewards is added to that item's mastery at once (what you find at your cap too: the game counts it), with
+  Mushroom Stew's +10% and an event's bonus while they run. The Mastery note says so: "seen Wed 3:15 PM, plus what
+  you've got since". It's worked out from the game's own replies (no requests); the item's page or the Mastery page sets it
+  exactly again. Harvests aren't covered yet, and an item whose mastery the Toolkit has never seen is left alone.
+- "Seen Tue 8:26 PM" (the Data check, the Mastery note and others) named only a weekday even when that was more
+  than a week ago. Anything 6 days old or more now shows its date: "Seen Nov 24, 8:26 PM".
+- Debug report: a new list, "Counts a read corrected". When a full inventory read changes a count the Toolkit had
+  kept from one of the game's replies, it lists the item, both numbers and which reply it was, so a wrong count can
+  be traced. Nothing is requested for it.
+- Times and dates (a mailbox's "until 3:15 PM", the Data check, the Debug report, a How to unlock download) and
+  Crop Amounts' line under the seed menu now come from the Toolkit's shared code. Nothing looks different.
+
 ## 1.60.3 (2026-12-03)
 - Locksmith Rewards: a long list of what a container gives (White Elephant Bag's 107 items) was cut off at the
   bottom of its row. A list too long for its row now shows what fits and "+ N more", which opens the rest ("Show
