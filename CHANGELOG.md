@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.61.7 (2026-12-05)
+- Unlock Goals: every place that opens with an item now has its "How to unlock" button, not only House of Cards
+  and Gary's Crushroom. Santa's Workshop (the Keyglobe) and the Haunted House (the QED Pack) are covered, and so
+  are Ember Lagoon, Whispering Creek, Lake Minerva, Large Island, Pirate's Cove, Glacier Lake and the Schoolhouse,
+  each with the Library's own words and, where a questline gives the item, which quest you're on.
+- The "Not unlocked yet:" line under Explore and Go Fishing now goes by the game's own "???" rows: one button for
+  each locked place the game lists there. An event place the game isn't offering right now is left out.
+- The Keyglobe, the QED Pack and Gary's Crushroom Key say on their own item pages which place they unlock.
+
 ## 1.61.6 (2026-12-05)
 - Debug report: a new line, "Seen in the game, not in the Toolkit's data". When a page you open shows an item or
   a place the Toolkit's data doesn't have yet, or a locked "???" place whose required item it doesn't know, the

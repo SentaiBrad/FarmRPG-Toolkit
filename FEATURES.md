@@ -298,9 +298,10 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 
 ## Unlock Goals
 
-**Where:** item pages, shops and Town, for account unlocks: the Swamp Puzzle's pieces, the Cursed Effigy, House of
-Cards, Gary's Crushroom. "How to unlock" buttons in Town, under Explore and Go Fishing ("Not unlocked yet:") and on a
-locked place's own page.
+**Where:** item pages, shops and Town, for account unlocks: the Swamp Puzzle's pieces, the Cursed Effigy, and every
+place that opens with an item (House of Cards, Gary's Crushroom, event places such as Santa's Workshop). "How to
+unlock" buttons in Town, under Explore and Go Fishing ("Not unlocked yet:", one for each place the game lists there
+as "???") and on a locked place's own page.
 
 **What you see:** where each part comes from, with links, and your next step with your progress (which quest of a
 questline you're on, whether a shop has it this week, what has to be unlocked first).
