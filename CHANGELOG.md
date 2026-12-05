@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.61.10 (2026-12-05)
+- Fishing: the "Things found here" card (your counts, Sell Unlocked Fish from the place) no longer goes missing
+  when Feed Fish has none left today. It was placed under Feed Fish, which the game leaves out then.
+- Compact Buttons: Feed Fish lines up with the other three buttons again while the game's new "BITING ends in"
+  countdown is showing. It hung a line too low. With no Feed Fish left, the three buttons fill the row.
+
 ## 1.61.9 (2026-12-05)
 - Crop Amounts: the farm's over-the-cap warning now counts what's on the field too, so it shows before you
   harvest. It adds what you have, the crop already planted and the next planting, and says "about 40 would go
