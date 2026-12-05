@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.61.8 (2026-12-05)
+- Unlock Goals: on Explore and Go Fishing the "How to unlock" button now sits on the game's own "???" row, the
+  way it does on a locked place in Town. The "Not unlocked yet:" line under the list, which named the places, is
+  gone: the row keeps the game's "???".
+- The button says only "How to unlock" until you look into it (tap it, or open the item's page from the row). After
+  that it names the item, for example "How to get the Keyglobe". Leave it alone and nothing is given away.
+
 ## 1.61.7 (2026-12-05)
 - Unlock Goals: every place that opens with an item now has its "How to unlock" button, not only House of Cards
   and Gary's Crushroom. Santa's Workshop (the Keyglobe) and the Haunted House (the QED Pack) are covered, and so

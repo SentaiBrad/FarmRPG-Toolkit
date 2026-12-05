@@ -300,8 +300,8 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 
 **Where:** item pages, shops and Town, for account unlocks: the Swamp Puzzle's pieces, the Cursed Effigy, and every
 place that opens with an item (House of Cards, Gary's Crushroom, event places such as Santa's Workshop). "How to
-unlock" buttons in Town, under Explore and Go Fishing ("Not unlocked yet:", one for each place the game lists there
-as "???") and on a locked place's own page.
+unlock" buttons on a locked place's row in Town, on each "???" row in Explore and Go Fishing (it names the item,
+"How to get the Keyglobe", only once you've looked into it) and on a locked place's own page.
 
 **What you see:** where each part comes from, with links, and your next step with your progress (which quest of a
 questline you're on, whether a shop has it this week, what has to be unlocked first).
@@ -317,7 +317,7 @@ another unlock opens that unlock's own page, with a trail at the top and Back. C
 - On a part's item page (e.g. Piece 04)
 - In shops (Borgen Mercantile, Borgen's Camp, Flea Market)
 - In Town: a "How to unlock" button on a place that's still locked (e.g. House of Cards)
-- Under Explore and Go Fishing, and on a locked place's page: "How to unlock" buttons
+- On a "???" place in Explore and Go Fishing, and on a locked place's page: "How to unlock" buttons
 
 **Data:** the Library, buddy.farm (quests) and the pages you open.
 
