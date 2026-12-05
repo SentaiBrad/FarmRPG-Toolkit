@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.61.1 (2026-12-04)
+- The list of buildings on your farm, read from your farm page, holds only your buildings. It also kept the page's
+  other links (the Farm Pond, the Forest, Farm Settings), which showed in the Debug report's "Farm" line; nothing on
+  screen was wrong. Open your farm once to replace a list saved before.
+
 ## 1.61.0 (2026-12-03)
 - New feature, Adventure Guide, for Redbrook Adventures. An adventure's page lists every ending the Library gives
   (folded, so nothing is spoiled): how many steps it takes, the Library's warnings and its rewards. "Guide me" on an
