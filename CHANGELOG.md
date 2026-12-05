@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.61.5 (2026-12-05)
+- Cooking Help reminders: the choice "Voice + in game" is now "In game + voice", worded like "System notification
+  + voice". Nothing else about it changed.
+- A place newer than the Toolkit's own list is called by the game's name for it, once you've opened the list it's
+  on (Explore, Go Fishing or the Mines). Until now the Toolkit said "this place" ("Reading what this place gives…",
+  "Sell Unlocked Fish from here").
+
 ## 1.61.4 (2026-12-05)
 - My Kitchen's meal menu (and any other menu the Toolkit adds counts to): the count text from the open list no
   longer flashes beside the name in the closed menu when the game redraws it (after Collect All, for one).

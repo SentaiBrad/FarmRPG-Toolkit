@@ -120,7 +120,7 @@ them opens My Kitchen. Picking a system notification asks your browser once. Rem
 - My Kitchen: when each of the four buttons is next ready
 - My Kitchen: each oven's next steps
 - Reminder: Stir ready / Taste ready / Season ready / Cooking done (off, in game, system notification,
-  system notification + voice, voice + in game)
+  system notification + voice, in game + voice)
 
 ## Food Enhancement
 
