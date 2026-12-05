@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.61.4 (2026-12-05)
+- My Kitchen's meal menu (and any other menu the Toolkit adds counts to): the count text from the open list no
+  longer flashes beside the name in the closed menu when the game redraws it (after Collect All, for one).
+- Adventure Guide: when the game draws the step you're on again (pull to refresh), the guide stays on that step.
+  It said "Guide: lost its place".
+
 ## 1.61.3 (2026-12-05)
 - Enter for Yes: Enter presses the button of a popup that has only one ("Success!" with OK). Until now Enter did
   nothing on those.
