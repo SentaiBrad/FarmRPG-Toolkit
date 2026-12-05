@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.61.6 (2026-12-05)
+- Debug report: a new line, "Seen in the game, not in the Toolkit's data". When a page you open shows an item or
+  a place the Toolkit's data doesn't have yet, or a locked "???" place whose required item it doesn't know, the
+  line lists it with the game's own name, so new things in the game are caught the day someone meets them. Nothing
+  is requested for it, and nothing on screen changes.
+
 ## 1.61.5 (2026-12-05)
 - Cooking Help reminders: the choice "Voice + in game" is now "In game + voice", worded like "System notification
   + voice". Nothing else about it changed.
