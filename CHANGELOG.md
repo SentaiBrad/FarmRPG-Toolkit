@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.61.2 (2026-12-04)
+- Mastery keeps up after a harvest too. The game doesn't let the Toolkit see what a harvest gave, so each crop you
+  harvested has its page read once, a second apart, as already happens after a craft. Harvests in a row share reads.
+
 ## 1.61.1 (2026-12-04)
 - The list of buildings on your farm, read from your farm page, holds only your buildings. It also kept the page's
   other links (the Farm Pond, the Forest, Farm Settings), which showed in the Debug report's "Farm" line; nothing on
