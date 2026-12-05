@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.61.9 (2026-12-05)
+- Crop Amounts: the farm's over-the-cap warning now counts what's on the field too, so it shows before you
+  harvest. It adds what you have, the crop already planted and the next planting, and says "about 40 would go
+  over your cap after this harvest and the next planting" when that passes your cap. Plain addition from the
+  page: nothing is read and nothing is stopped.
+
 ## 1.61.8 (2026-12-05)
 - Unlock Goals: on Explore and Go Fishing the "How to unlock" button now sits on the game's own "???" row, the
   way it does on a locked place in Town. The "Not unlocked yet:" line under the list, which named the places, is

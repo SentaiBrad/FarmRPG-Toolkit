@@ -264,7 +264,8 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 - **Seed list:** how many of each crop you have (red at your cap) and each crop's grow time with your perks, lined
   up in columns ("Rice (4422) | 4,139 / 5,078 | 2d"). On phones the phone's own picker can't line them up.
 - **A line under the seed menu:** about how many the planting gives with your perks and meals, how long it takes,
-  your count against your cap (with a warning when some would go over), and the crop's mastery.
+  your count against your cap (with a warning when some would go over, counting what's already on the field, so
+  it shows before you harvest), and the crop's mastery.
 - **Grape Juice Vat:** the crop with the longest grow time that fits under your cap.
 - **Feed Mill:** how much Feed one of each crop makes.
 
