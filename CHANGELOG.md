@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.61.3 (2026-12-05)
+- Enter for Yes: Enter presses the button of a popup that has only one ("Success!" with OK). Until now Enter did
+  nothing on those.
+- Cooking Help reminders: a system notification no longer comes with the Toolkit's note in the game as well (the
+  system popup covered it). The note is shown instead only where your browser can't show a system notification (not
+  allowed, or a phone that doesn't have them), so a reminder is never lost. "System + in game" is gone from the
+  choices; if you had it, you now have "System notification". New choice: "System notification + voice".
+
 ## 1.61.2 (2026-12-04)
 - Mastery keeps up after a harvest too. The game doesn't let the Toolkit see what a harvest gave, so each crop you
   harvested has its page read once, a second apart, as already happens after a craft. Harvests in a row share reads.

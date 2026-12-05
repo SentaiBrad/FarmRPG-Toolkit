@@ -34,7 +34,7 @@ Each feature below has the same parts:
 | [Place Counts](#place-counts) | Your counts of what a place gives, while you explore or fish |
 | [Compact Buttons](#compact-buttons) | Shorter game buttons on a wide screen |
 | [buddy.farm Links](#buddyfarm-links) | buddy.farm for every place, quest, pet and townsfolk |
-| [Enter for Yes](#enter-for-yes) | Enter presses Yes in the game's Yes / Cancel popups |
+| [Enter for Yes](#enter-for-yes) | Enter presses Yes in the game's Yes / Cancel popups, and OK |
 | [Toolkit Menu](#toolkit-menu) | Data check, shortcuts, Settings, Debug |
 | [On phones](#on-phones) | Tooltips, layout, folding |
 
@@ -112,8 +112,9 @@ the first time an item page needs it, then kept current from the counts the Tool
 from My Kitchen whenever it's open. The Toolkit never presses anything for you.
 
 Reminders when a step is ready (stir, taste, season, cooking done), each one: off, in the game (a Toolkit note,
-bottom right), a system notification, both, or a voice too. Tapping any of them opens My Kitchen. Picking a system
-notification asks your browser once. Reminders make no requests to the game.
+bottom right), or a system notification, each with a voice too if you like. Where your browser can't show a system
+notification (not allowed, or a phone that doesn't have them), the note in the game is shown instead. Tapping any of
+them opens My Kitchen. Picking a system notification asks your browser once. Reminders make no requests to the game.
 
 **Settings:**
 - My Kitchen: when each of the four buttons is next ready
@@ -468,7 +469,8 @@ Links only: nothing is read from buddy.farm for this.
 **Where:** the game's own popups, with a keyboard: the centred ones and the ones that slide up from the bottom (the
 Turkey Trot's "Really cheer Buddy on?").
 
-**What you see:** in a Yes / Cancel popup, Enter presses Yes, exactly like tapping it. While any popup is open, Enter
+**What you see:** in a Yes / Cancel popup, Enter presses Yes, exactly like tapping it. In a popup with one button
+("Success!" with OK), Enter presses that button. While any popup is open, Enter
 never presses the button behind it (on its own, the game's Enter pressed Cheer! again and opened another popup).
 Holding Enter down never answers a second popup, and a box to type in keeps its own Enter.
 
