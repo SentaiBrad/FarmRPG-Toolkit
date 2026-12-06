@@ -334,6 +334,9 @@ another unlock opens that unlock's own page, with a trail at the top and Back. C
   the Library gives (folded so nothing is spoiled). Each ending shows how many steps it takes, the Library's own
   warnings (what to do first, what you need to carry) and its rewards behind a second fold. A reward an unlock needs
   (the Cursed Effigy's head and body, in The Temple of Fate) is shown outside the fold with a "How to unlock" button.
+- Coming from a Toolkit link for an item an ending gives (Unlock Goals, a Help Request's page): "You came for
+  (the item)" above the folded list names each ending that gives it, with its "Guide me" button, and that ending
+  is marked in the list.
 - "Guide me" on an ending turns the guide on. Then, on each step of the story, a line says the guide is on, which
   ending and which step you're at, and the choice to press is tinted and carries "➜ Step 2 of 4".
 - Nothing is pressed for you, and nothing is guessed. A choice is marked only when its words are the Library's step
@@ -410,17 +413,18 @@ with the rest in its tooltip. When the list opens, the Toolkit reads the page of
 yet (once each, one at a time, a couple of seconds apart, and it stops if you leave the list), so the lines fill in
 over a few seconds the first time. Nothing is completed for you.
 
-On a request's own page, an item you're short of that only a Secret Password or a Schoolhouse quiz gives (nothing
-drops, makes, sells or trades it) says so under it, with the way there. For a password: where it's from, the
-password itself folded until you tap it (a spoiler), and a button that takes you to the Post Office with the
-password filled in; Submit Password stays yours to press. For a quiz: a link to the Schoolhouse, the quiz and the
-score it asks for.
+On a request's own page, an item you're short of that only a Secret Password, a Schoolhouse quiz or a Redbrook
+Adventure's ending gives (nothing drops, makes, sells or trades it) says so under it, with the way there. For a
+password: where it's from, the password itself folded until you tap it (a spoiler), and a button that takes you to
+the Post Office with the password filled in; Submit Password stays yours to press. For a quiz: a link to the
+Schoolhouse, the quiz and the score it asks for. For an adventure: a link to its page, which opens with the ending
+that gives the item marked (see Adventure Guide).
 
 **Settings:**
 - What a request still needs ("have / need" for the items you're short of)
 - Rewards that would take you over your cap
-- On a request's page: where an item you're short of comes from when only a Secret Password or a Schoolhouse quiz
-  gives it
+- On a request's page: where an item you're short of comes from when only a Secret Password, a Schoolhouse quiz
+  or a Redbrook Adventure's ending gives it
 
 ---
 

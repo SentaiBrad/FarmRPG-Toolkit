@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.62.8 (2026-12-06)
+- Adventure Guide: a Toolkit link to a Redbrook Adventure for an item now carries that item. The adventure's page
+  opens with "You came for (the item)" above the folded list, naming each ending that gives it with its "Guide me"
+  button, and that ending is marked in the list. Unlock Goals' links do this (the Cursed Effigy's parts at the
+  Temple of Fate). Nothing is pressed for you.
+- Help Requests: on a request's own page, an item you're short of that only a Redbrook Adventure's ending gives
+  says so under it too, with that link.
+
 ## 1.62.7 (2026-12-06)
 - Help Requests: on a request's own page, an item you're short of that only a Secret Password or a Schoolhouse quiz
   gives now says so under it, with the way there (for example Knowledge is Power III's Library Card). The
