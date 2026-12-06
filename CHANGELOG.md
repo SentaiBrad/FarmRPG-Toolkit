@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.62.4 (2026-12-05)
+- Meals: the ⓘ text for Festive Eggnog and Breakfast Boost no longer says the same thing several times. Eggnog
+  keeps what it does, then "Cookable during December, can be used anytime." and "Fairly easy to get in giveaways
+  chat."
+
 ## 1.62.3 (2026-12-05)
 - Unlock Goals: the "How to unlock" pages for the Sinking Swamp and the Cursed Effigy no longer show "The short
   answer" either. It repeated the line at the top of the page and the "Last step" at the bottom.
