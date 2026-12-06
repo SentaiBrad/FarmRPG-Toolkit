@@ -405,8 +405,9 @@ Well Tips, Murky WW and WW Drops Table (the list comes from the Library's own in
 
 **What you see:** under each request's name, the items it still needs that you're short of ("12 / 200", have /
 need), and which of its rewards would take you over your cap. Item pictures, three at most of each, then "+N more"
-with the rest in its tooltip. A request shows this once you've opened it: the Toolkit reads what it wants and gives
-from its own page then, and never asks the game for it. Nothing is completed for you.
+with the rest in its tooltip. When the list opens, the Toolkit reads the page of each request it hasn't read
+yet (once each, one at a time, a couple of seconds apart, and it stops if you leave the list), so the lines fill in
+over a few seconds the first time. Nothing is completed for you.
 
 **Settings:**
 - What a request still needs ("have / need" for the items you're short of)

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.62.6 (2026-12-06)
+- Help Requests: you no longer have to open a request and come back to see what it needs. When the list opens,
+  the Toolkit reads the page of each request it hasn't read yet: once each, one at a time, a couple of seconds
+  apart, and it stops if you leave the list.
+
 ## 1.62.5 (2026-12-05)
 - Meals: Lemon Cream Pie's ⓘ text no longer says "you will get even more items than usual", which is at odds
   with what the Library's Meals page says it does (it helps you explore faster).
