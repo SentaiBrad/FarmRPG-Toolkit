@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.61.11 (2026-12-05)
+- Compact Buttons: when you have no Fish Flakes, the game leaves the Feed Fish button out. Its place in the row
+  is now kept by a dashed placeholder, "Feed Fish · 0 Left", that opens the Fish Flakes page, where Item Uses
+  lists where to get them. On a screen wider than a phone; a phone keeps the game's layout.
+
 ## 1.61.10 (2026-12-05)
 - Fishing: the "Things found here" card (your counts, Sell Unlocked Fish from the place) no longer goes missing
   when Feed Fish has none left today. It was placed under Feed Fish, which the game leaves out then.

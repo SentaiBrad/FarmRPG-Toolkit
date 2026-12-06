@@ -401,7 +401,7 @@ Well Tips, Murky WW and WW Drops Table (the list comes from the Library's own in
 ## Place Counts
 
 **Where:** an exploring place's screen (the one with Continue), under the game's buttons, and a fishing spot's screen,
-under "Feed Fish".
+under the game's buttons there (Feed Fish, or the "BITING ends in" countdown).
 
 **What you see:** everything that place gives, in the game's own order, with your count "have / cap", red at your
 cap. Each item links to its page. Counts change with every explore or catch, from what the game's reply says you
@@ -438,7 +438,8 @@ between, the game's own replies.
 
 **What you see:** the game's big buttons are shorter (48px instead of 60 and more), so more of the page fits: Sell
 Unlocked Fish, Large Net and LN x10 share a row with Feed Fish. Every button stays, does the same thing and keeps its
-colour and words. On a phone nothing changes.
+colour and words. With no Fish Flakes the game leaves Feed Fish out: a dashed placeholder keeps its place ("Feed
+Fish · 0 Left") and opens the Fish Flakes page. On a phone nothing changes.
 
 **Settings:**
 - Fishing: Sell Unlocked Fish, Large Net, LN x10 and Feed Fish in one row
