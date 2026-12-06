@@ -364,7 +364,8 @@ a story comes from the pages you open; nothing is requested.
 **What you see:** cards that only hint at a secret also say what it is and how far along you are:
 - Temple: "Something Strange" (the Cursed Effigy)
 - Farmhouse: where the locked PIES's Pie Machine comes from
-- Post Office: the Secret Passwords you haven't entered
+- Post Office: the Secret Passwords you haven't entered. Tap one and it's put in the Password box for you (no copy
+  and paste); Submit Password stays yours to press
 
 **Settings:** each of the three above.
 
@@ -401,7 +402,7 @@ Well Tips, Murky WW and WW Drops Table (the list comes from the Library's own in
 
 ## Help Requests
 
-**Where:** the Help Requests list.
+**Where:** the Help Requests list, and a request's own page.
 
 **What you see:** under each request's name, the items it still needs that you're short of ("12 / 200", have /
 need), and which of its rewards would take you over your cap. Item pictures, three at most of each, then "+N more"
@@ -409,9 +410,17 @@ with the rest in its tooltip. When the list opens, the Toolkit reads the page of
 yet (once each, one at a time, a couple of seconds apart, and it stops if you leave the list), so the lines fill in
 over a few seconds the first time. Nothing is completed for you.
 
+On a request's own page, an item you're short of that only a Secret Password or a Schoolhouse quiz gives (nothing
+drops, makes, sells or trades it) says so under it, with the way there. For a password: where it's from, the
+password itself folded until you tap it (a spoiler), and a button that takes you to the Post Office with the
+password filled in; Submit Password stays yours to press. For a quiz: a link to the Schoolhouse, the quiz and the
+score it asks for.
+
 **Settings:**
 - What a request still needs ("have / need" for the items you're short of)
 - Rewards that would take you over your cap
+- On a request's page: where an item you're short of comes from when only a Secret Password or a Schoolhouse quiz
+  gives it
 
 ---
 

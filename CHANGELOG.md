@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.62.7 (2026-12-06)
+- Help Requests: on a request's own page, an item you're short of that only a Secret Password or a Schoolhouse quiz
+  gives now says so under it, with the way there (for example Knowledge is Power III's Library Card). The
+  password stays folded until you tap it, and a button takes you to the Post Office with it filled in; a quiz
+  item links to the Schoolhouse and names the quiz and the score it asks for. Its own setting.
+- Passwords are filled in for you instead of copied and pasted: at the Post Office, tap any password in the
+  Toolkit's "you haven't entered" list and it goes in the Password box. Submit Password stays yours to press.
+
 ## 1.62.6 (2026-12-06)
 - Help Requests: you no longer have to open a request and come back to see what it needs. When the list opens,
   the Toolkit reads the page of each request it hasn't read yet: once each, one at a time, a couple of seconds
