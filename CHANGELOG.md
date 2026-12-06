@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.62.2 (2026-12-05)
+- Unlock Goals: a "How to unlock" page with a single step (a place one item opens, such as Santa's Workshop) no
+  longer shows "The short answer" above it, which was that step's own text a second time.
+
 ## 1.62.1 (2026-12-05)
 - Locksmith: in the game's rewards popup, when the list is long enough to scroll, the amounts ("×1") no longer
   butt up against the scroll bar.
