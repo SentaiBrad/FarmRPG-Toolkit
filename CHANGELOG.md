@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.62.5 (2026-12-05)
+- Meals: Lemon Cream Pie's ⓘ text no longer says "you will get even more items than usual", which is at odds
+  with what the Library's Meals page says it does (it helps you explore faster).
+
 ## 1.62.4 (2026-12-05)
 - Meals: the ⓘ text for Festive Eggnog and Breakfast Boost no longer says the same thing several times. Eggnog
   keeps what it does, then "Cookable during December, can be used anytime." and "Fairly easy to get in giveaways
