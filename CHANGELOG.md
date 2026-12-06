@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.62.9 (2026-12-06)
+- Crops: on a phone, your count in the game's seed menu no longer sits on top of the seed's name. There it goes
+  under the name; on a wider screen it stays before the grow time.
+
 ## 1.62.8 (2026-12-06)
 - Adventure Guide: a Toolkit link to a Redbrook Adventure for an item now carries that item. The adventure's page
   opens with "You came for (the item)" above the folded list, naming each ending that gives it with its "Guide me"
