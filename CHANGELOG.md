@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.62.3 (2026-12-05)
+- Unlock Goals: the "How to unlock" pages for the Sinking Swamp and the Cursed Effigy no longer show "The short
+  answer" either. It repeated the line at the top of the page and the "Last step" at the bottom.
+- Nothing said twice, in five more spots:
+  - An item that opens a place (such as the Keyglobe): its page no longer starts with "This opens Santa's
+    Workshop." when the Library's sentence under it already says so.
+  - Help Requests: the line reads "Rewards: … 64 would go over your cap", not "Rewards over your cap: … over
+    your cap".
+  - Meals: the ⓘ text leaves out Library sentences that only restate the same numbers ("Over The Moon gives you
+    10% more.").
+  - A townsfolk's mailbox: a gift too small to move their level or its percent no longer ends with
+    "→ Lv 52 32%" on every row.
+  - Locksmith: a container named for exactly what it gives ("25 Gold") has no "Gives 25 Gold" line.
+
 ## 1.62.2 (2026-12-05)
 - Unlock Goals: a "How to unlock" page with a single step (a place one item opens, such as Santa's Workshop) no
   longer shows "The short answer" above it, which was that step's own text a second time.
