@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.62.1 (2026-12-05)
+- Locksmith: in the game's rewards popup, when the list is long enough to scroll, the amounts ("×1") no longer
+  butt up against the scroll bar.
+
 ## 1.62.0 (2026-12-05)
 - New: Help Requests. On the Help Requests list, under each request's name: the items it still needs that you're
   short of ("have / need"), and which of its rewards would take you over your cap. Item pictures, three at most
