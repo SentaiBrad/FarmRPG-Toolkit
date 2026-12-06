@@ -31,6 +31,7 @@ Each feature below has the same parts:
 | [Library Hints](#library-hints) | What a hinted secret is |
 | [Quiz Answers](#quiz-answers) | The answer to each quiz question |
 | [Wishing Well](#wishing-well) | What a toss can give, and the chances |
+| [Help Requests](#help-requests) | What each request still needs, on the list |
 | [Place Counts](#place-counts) | Your counts of what a place gives, while you explore or fish |
 | [Compact Buttons](#compact-buttons) | Shorter game buttons on a wide screen |
 | [buddy.farm Links](#buddyfarm-links) | buddy.farm for every place, quest, pet and townsfolk |
@@ -395,6 +396,21 @@ links to those items. It changes as you pick another item. It never tosses anyth
 Well Tips, Murky WW and WW Drops Table (the list comes from the Library's own index when the Toolkit is built).
 
 **Data:** buddy.farm, checked against the Library's WW Drops Table when the Toolkit is built.
+
+---
+
+## Help Requests
+
+**Where:** the Help Requests list.
+
+**What you see:** under each request's name, the items it still needs that you're short of ("12 / 200", have /
+need), and which of its rewards would take you over your cap. Item pictures, three at most of each, then "+N more"
+with the rest in its tooltip. A request shows this once you've opened it: the Toolkit reads what it wants and gives
+from its own page then, and never asks the game for it. Nothing is completed for you.
+
+**Settings:**
+- What a request still needs ("have / need" for the items you're short of)
+- Rewards that would take you over your cap
 
 ---
 

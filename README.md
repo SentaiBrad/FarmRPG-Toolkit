@@ -61,6 +61,7 @@ off: **My Settings > FarmRPG Toolkit**, or the **Toolkit** bar (the compass) at 
   [pet items over max inventory](FEATURES.md#pet-items).
 - **Townsfolk and progress:** [townsfolk loves, likes and hates, and Friendship XP per gift](FEATURES.md#friendship-gifts),
   [how to unlock Sinking Swamp, Gary's Crushroom and House of Cards](FEATURES.md#unlock-goals),
+  [what each Help Request still needs](FEATURES.md#help-requests),
   [Temple of Reward chain progress](FEATURES.md#temple-helper),
   [what the game's secret hints mean](FEATURES.md#library-hints),
   [Schoolhouse quiz answers](FEATURES.md#quiz-answers).

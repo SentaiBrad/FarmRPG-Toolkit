@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.62.0 (2026-12-05)
+- New: Help Requests. On the Help Requests list, under each request's name: the items it still needs that you're
+  short of ("have / need"), and which of its rewards would take you over your cap. Item pictures, three at most
+  of each, then "+N more" with the rest in its tooltip.
+- A request shows this once you've opened it: the Toolkit reads what it wants and gives from its own page then,
+  and never asks the game for it. Nothing is completed for you.
+
 ## 1.61.11 (2026-12-05)
 - Compact Buttons: when you have no Fish Flakes, the game leaves the Feed Fish button out. Its place in the row
   is now kept by a dashed placeholder, "Feed Fish · 0 Left", that opens the Fish Flakes page, where Item Uses
