@@ -478,7 +478,8 @@ counts (the Workshop, the Locksmith, a mailbox, the Craftworks page) update them
 
 At a fishing spot, the card's title line has a "Sell Unlocked Fish from (the place)" button: the game's Sell Unlocked
 Fish for that place only. It sells only fish, only ones the place's info page shows unlocked (read again the moment
-you tap), and never anything locked. The game's own Yes / Cancel question lists each fish and how many first.
+you tap), and never anything locked. The game's own Yes / Cancel question lists each fish and how many first. Three fish are sold at a time, and "You
+sold…" then shows as the game's note at the top, which goes away by itself.
 
 **Settings:**
 - At fishing spots too

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.63.1 (2026-12-07)
+- Sell Unlocked Fish is faster: three fish are sold at a time, not one after another (about 0.4 s for eight fish,
+  from over a second). It still stops if the game refuses one.
+- After a sale that went through, "You sold…" is the game's note at the top, which goes away by itself. The box
+  that waits for a tap only comes when something went wrong.
+
 ## 1.63.0 (2026-12-07)
 - New: Workshop Sort. A "Sort" button on the Workshop's "Craftable Items" line opens a box in the middle of the
   screen, like the game's own. Sort by the game's order, Name, Silver, Mastery to go, Mastery Progress, You have or
