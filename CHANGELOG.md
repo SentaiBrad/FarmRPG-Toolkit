@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.62.19 (2026-12-06)
+- Fixed: the "crops grown" reminder was often missed while the farm was open. The farm redraws its crops the second
+  they're grown, and that dropped the reminder just before it was given. A reminder whose time has just come is now
+  always given (every kind of reminder).
+
 ## 1.62.18 (2026-12-06)
 - Shops: a "New" tag after the name of each thing on sale now that wasn't there the last time you looked (the Flea
   Market's hourly items, Borgen's Camp's week, any shop). It stays until the shop's items change again, however
