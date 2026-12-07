@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.62.22 (2026-12-06)
+- Fixed: the Food button could stay hidden after opening a page (often the Workshop and other long pages). It waited
+  for the game's top bar to finish sliding in, and on a slow page the game never marks the bar as finished. It now
+  goes by the page itself.
+
 ## 1.62.21 (2026-12-06)
 - Meal Reminders, on a wide screen: the Food button says more at a glance. A dot per meal (green running, orange
   not eaten; hover one for its name), then the meals not eaten by name and how many are running with the shortest
