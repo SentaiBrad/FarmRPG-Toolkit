@@ -512,7 +512,7 @@ Holding Enter down never answers a second popup, and a box to type in keeps its 
 
 ## Toolkit Menu
 
-**Where:** the Toolkit bar (the compass) at the bottom of the game's left menu. On phones, open the left menu.
+**Where:** the Toolkit bar (the compass) at the bottom of the game's left menu. On a phone, the Toolkit button in the game's bottom bar (before Home and Meals) opens it in one tap.
 
 **What you see:**
 - **Data check:** pages to open so the Toolkit's numbers are current (your perks, Mastery, Help Requests, Townsfolk

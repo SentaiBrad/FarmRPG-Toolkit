@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.62.10 (2026-12-06)
+- Toolkit Menu: on a phone, a Toolkit button (the compass, with the Data check badge) in the game's bottom bar,
+  before Home and Meals. One tap opens the left menu with the Toolkit's list already open. It has its own option.
+- On a phone, a line that wraps no longer leaves a " ·" hanging at the end: the dot moves down with the part after
+  it (the Mines list, the farm's crop line, Help Needed and others).
+- Workshop: on a phone, a long name's mastery drops to the next line instead of running to the screen's edge.
+- Settings: an option's wrapped text lines up with its first line, options sit a little further apart on a phone,
+  and a feature's fold arrow is larger.
+- On a phone, the Toolkit's own buttons (such as "Sell Unlocked Fish from Farm Pond") are taller, and the left
+  menu's Data check badge no longer touches the word "Toolkit".
+
 ## 1.62.9 (2026-12-06)
 - Crops: on a phone, your count in the game's seed menu no longer sits on top of the seed's name. There it goes
   under the name; on a wider screen it stays before the grow time.
