@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.62.12 (2026-12-06)
+- Crop Amounts: a reminder when your crops are grown ("Reminder: crops grown" in its options, off until you choose:
+  in the game, a system notification, with a voice if you like). The times are the game's own, from the last time
+  the farm was open; tapping the reminder opens the farm. No requests to the game.
+- Meal Reminders: a reminder when a running meal runs out ("Reminder: a meal ran out", off until you choose).
+- Reminders from different features no longer replace each other.
+
 ## 1.62.11 (2026-12-06)
 - On a phone, two long notes fold to one line until you tap them: the Flea Market's ("Hardest to get elsewhere
   first") and Mastery's ("Mastery Progress from your Mastery page", in the Workshop, in a Crafting Recipe and under

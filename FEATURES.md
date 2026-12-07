@@ -152,6 +152,7 @@ Meals perk, eat from the list ("Eat · 461"); the game still asks before eating.
 **Settings:**
 - Show the word "Food" and the count (off: just the coloured dot)
 - Eat buttons in the list, if you own the Quick Meals perk (the game asks before eating)
+- Reminder: a meal ran out (off until you choose: in the game, a system notification, with a voice if you like)
 
 **Data:** what's running, from Home and the Quick Meals panel.
 
@@ -269,6 +270,8 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
   it shows before you harvest), and the crop's mastery.
 - **Grape Juice Vat:** the crop with the longest grow time that fits under your cap.
 - **Feed Mill:** how much Feed one of each crop makes.
+- **A reminder when your crops are grown** (off until you choose): in the game, or a system notification, with a
+  voice if you like. The times are the game's own from the last time the farm was open; tapping it opens the farm.
 
 **Settings:**
 - How many you have (in the seed list and on the line, red at your cap)
