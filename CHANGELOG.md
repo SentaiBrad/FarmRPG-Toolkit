@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.62.13 (2026-12-06)
+- Three more reminders, each off until you choose (in the game, a system notification, with a voice if you like).
+  They go by the clock only: no requests to the game.
+  - Flea Market: "Reminder: the hourly items changed", at the top of every hour; tapping it opens the Flea Market.
+  - Toolkit Menu: "Reminder: the daily reset" (midnight game time).
+  - Toolkit Menu: "Reminder: Borgen's Camp is open (Wednesdays)"; tapping it opens the camp.
+- The daily reset and Borgen's Camp reminders can come at a time you set on your own clock instead (the first time
+  your clock shows it after the reset); left empty, they come at the reset itself.
+
 ## 1.62.12 (2026-12-06)
 - Crop Amounts: a reminder when your crops are grown ("Reminder: crops grown" in its options, off until you choose:
   in the game, a system notification, with a voice if you like). The times are the game's own, from the last time

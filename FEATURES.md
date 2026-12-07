@@ -202,6 +202,8 @@ It never buys anything.
 - Odds per AP and per Large Net, with your perks (off: per catch or explore)
 - How many of each you have (and after buying, once you change the amount)
 - The same counts at Borgen's Camp and Borgen Mercantile
+- Reminder: the hourly items changed (off until you choose: in the game, a system notification, with a voice if you
+  like), at the top of every hour; it goes by the clock and makes no requests to the game
 
 **Data:** buddy.farm and the Library (drop odds); your counts are read when the page opens.
 
@@ -533,6 +535,9 @@ Holding Enter down never answers a second popup, and a box to type in keeps its 
 - Row height in the menu, on a wide screen: 44px (the game's size), 40px, 36px, or 32px with smaller text
   (starts at 40px)
 - Row height in the menu, on a phone: the same choices (starts at 44px)
+- Reminders (off until you choose: in the game, a system notification, with a voice if you like; by the clock only,
+  no requests to the game): the daily reset, and Borgen's Camp is open (Wednesdays). Each comes at the reset itself
+  (midnight game time), or at a time you set on your own clock (the first time your clock shows it after the reset)
 - Shortcuts: Mastery *(off)*, Help Requests, Friendship Levels *(off)*, Temple of Reward *(off)*, Locksmith *(off)*,
   Flea Market *(off)*, Borgen's Camp *(off)*, Borgen Mercantile *(off)*
 - Toolkit: Settings, Debug (on while the Toolkit is being tested)
