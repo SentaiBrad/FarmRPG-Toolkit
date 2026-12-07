@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.62.18 (2026-12-06)
+- Shops: a "New" tag after the name of each thing on sale now that wasn't there the last time you looked (the Flea
+  Market's hourly items, Borgen's Camp's week, any shop). It stays until the shop's items change again, however
+  often you come back; hover or long-press it for when you last looked. Nothing is read for it.
+
+## 1.62.17 (2026-12-06)
+- Fixed: in Town, the "How to unlock" button on a locked place (House of Cards) did nothing of its own: a click went
+  to the game's Library page behind it, and the button was dimmed and underlined like the game's row. It now opens
+  the Toolkit's How to unlock page and looks like the Toolkit's other buttons.
+
 ## 1.62.16 (2026-12-06)
 - Reminders: "Voice volume" at the top of the Reminders section on the settings page, 10% to 100%, for every reminder
   given with a voice. Picking one says "Voice volume" at that volume.

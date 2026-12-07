@@ -199,6 +199,9 @@ Meals perk, eat from the list ("Eat · 461"); the game still asks before eating.
 
 It never buys anything.
 
+In every shop (this one, Borgen's Camp and the rest), with or without this feature: a "New" tag after the name of
+each thing on sale now that wasn't there the last time you looked, until the shop's items change again.
+
 **Settings:**
 - Bundles first, with what's inside
 - Hourly items: how else to get them, hardest first
