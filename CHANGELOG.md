@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.62.15 (2026-12-06)
+- The daily reset reminder, with no time set, comes 15 minutes after the reset instead of at it (the game is down
+  for the first 10 minutes). A time you set is on your own clock, as before.
+
 ## 1.62.14 (2026-12-06)
 - The settings page is sorted into categories: Farm, Kitchen and meals, Town, Explore, fish and mine, Townsfolk and
   quests, Items and mastery, The Toolkit. Each is folded until you tap it and says how many of its features are on.
