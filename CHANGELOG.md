@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.62.21 (2026-12-06)
+- Meal Reminders, on a wide screen: the Food button says more at a glance. A dot per meal (green running, orange
+  not eaten; hover one for its name), then the meals not eaten by name and how many are running with the shortest
+  time left, as far as there's room beside the title. A phone keeps the small button.
+- The Food list has a pin: pinned, it stays open and comes up on every page with a Food button, until you tap the
+  pin again.
+- The Food list also shows every other meal that's running, with its time left ("Also running").
+
+## 1.62.20 (2026-12-06)
+- Meal Reminders: the Food button is on the All Pet Items page too, with the meal that gives more items from pets
+  (it was only on the Pets page). The "Pets" switch in its options covers both.
+
 ## 1.62.19 (2026-12-06)
 - Fixed: the "crops grown" reminder was often missed while the farm was open. The farm redraws its crops the second
   they're grown, and that dropped the reminder just before it was given. A reminder whose time has just come is now

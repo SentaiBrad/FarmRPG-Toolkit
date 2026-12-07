@@ -145,11 +145,13 @@ of uses say how many each one adds when you eat another ("50 uses · +50 each").
 
 ## Meal Reminders
 
-**Where:** next to the page title on the farm, fishing, exploring, pets, sawmill, market, kitchen, Workshop and
+**Where:** next to the page title on the farm, fishing, exploring, pets (and All Pet Items), sawmill, market, kitchen, Workshop and
 townsfolk mailboxes.
 
 **What you see:** a "Food" button with how many of the page's meals are running ("Food 2/6"), green when all are,
-orange when one isn't. Tap it for each meal's effect and time left (uses left for Lemon Seltzer). With the Quick
+orange when one isn't. On a wide screen it also shows a dot per meal and, where there's room, the meals not eaten by
+name and the shortest time left. Tap it for each meal's effect and time left (uses left for Lemon Seltzer), plus
+every other meal that's running; the list's pin keeps it open on every page with a Food button. With the Quick
 Meals perk, eat from the list ("Eat · 461"); the game still asks before eating.
 
 **Settings:**
