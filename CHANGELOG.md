@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.62.11 (2026-12-06)
+- On a phone, two long notes fold to one line until you tap them: the Flea Market's ("Hardest to get elsewhere
+  first") and Mastery's ("Mastery Progress from your Mastery page", in the Workshop, in a Crafting Recipe and under
+  "Things found here"). Open or folded, your choice is remembered. On a wider screen they read as before.
+
 ## 1.62.10 (2026-12-06)
 - Toolkit Menu: on a phone, a Toolkit button (the compass, with the Data check badge) in the game's bottom bar,
   before Home and Meals. One tap opens the left menu with the Toolkit's list already open. It has its own option.
