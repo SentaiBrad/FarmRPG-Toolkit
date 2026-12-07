@@ -545,8 +545,8 @@ Holding Enter down never answers a second popup, and a box to type in keeps its 
 - Row height in the menu, on a phone: the same choices (starts at 44px)
 - Reminders (off until you choose: in the game, a system notification, with a voice if you like; by the clock only,
   no requests to the game): the daily reset, and Borgen's Camp is open (Wednesdays). The daily reset one comes 15 minutes
-  after the reset (midnight game time; the game is down for the first 10 minutes) and the camp one when it opens, or
-  each at a time you set on your own clock (the first time your clock shows it after the reset)
+  before the reset (midnight game time; the game is then down for 10 minutes), so there's time to use what's at its
+  cap, and the camp one when it opens, or each at a time you set on your own clock
 - Shortcuts: Mastery *(off)*, Help Requests, Friendship Levels *(off)*, Temple of Reward *(off)*, Locksmith *(off)*,
   Flea Market *(off)*, Borgen's Camp *(off)*, Borgen Mercantile *(off)*
 - Toolkit: Settings, Debug (on while the Toolkit is being tested)

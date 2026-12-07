@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.62.24 (2026-12-06)
+- The daily reset reminder now comes 15 minutes before the reset, not after it, so there's time to use up what's at
+  its cap before the reset adds more ("Daily reset at 10:00 PM", in your own clock's time). A time you set yourself
+  still wins. Open the game inside those 15 minutes and you still get it.
+
+## 1.62.23 (2026-12-06)
+- The wide Food button names the three 3x cookies once, as "Cookies" ("Cookies and Breakfast Boost not eaten"). The
+  dot's tooltip and the list still name each one.
+
 ## 1.62.22 (2026-12-06)
 - Fixed: the Food button could stay hidden after opening a page (often the Workshop and other long pages). It waited
   for the game's top bar to finish sliding in, and on a slow page the game never marks the bar as finished. It now
