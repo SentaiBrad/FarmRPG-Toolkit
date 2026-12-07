@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.62.14 (2026-12-06)
+- The settings page is sorted into categories: Farm, Kitchen and meals, Town, Explore, fish and mine, Townsfolk and
+  quests, Items and mastery, The Toolkit. Each is folded until you tap it and says how many of its features are on.
+- Reminders have a section of their own at the top: every feature's reminders in one list, each with how it's given
+  and, for the daily reset and Borgen's Camp, its time. They're no longer among each feature's options.
+- A feature is one line (its name, its summary on a wide screen, its switch); what it does is the first thing inside
+  its options. A dot marks a feature whose options you've changed from the defaults.
+- A search box finds a feature, an option or a reminder by its words.
+
 ## 1.62.13 (2026-12-06)
 - Three more reminders, each off until you choose (in the game, a system notification, with a voice if you like).
   They go by the clock only: no requests to the game.

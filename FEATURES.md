@@ -1,8 +1,11 @@
 # FarmRPG Toolkit: features in detail
 
 Every feature, and each part of it, can be switched on or off on the **FarmRPG Toolkit** settings page
-(**My Settings > FarmRPG Toolkit**, or **Settings** in the Toolkit menu): each feature's switch is on its row, and a
-tap on its name shows its options (folded on phones, open on wider screens; "Open all" / "Fold all" at the top).
+(**My Settings > FarmRPG Toolkit**, or **Settings** in the Toolkit menu). The features are sorted into categories
+(Farm, Kitchen and meals, Town, Explore, fish and mine, Townsfolk and quests, Items and mastery, The Toolkit): tap a
+category to see its features, each with its switch on its row, and tap a feature's name to see its options ("Open
+all" / "Fold all" and a search box at the top). Every feature's reminders are together in the **Reminders** section
+at the top of that page.
 Each feature below has the same parts:
 
 - **Where:** the game pages it adds to.
