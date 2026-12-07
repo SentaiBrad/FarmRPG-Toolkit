@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.63.0 (2026-12-07)
+- New: Workshop Sort. A "Sort" button on the Workshop's "Craftable Items" line opens a box in the middle of the
+  screen, like the game's own. Sort by the game's order, Name, Silver, Mastery to go, Mastery Progress, You have or
+  Can craft, lowest or highest first. Two switches at the top: sort Favorite Items too, and put the ones you can
+  craft now first. Your choice is remembered; nothing is asked of the game.
+- The box is a new shared piece: a page's small settings can sit in one, on the page, not on the settings page.
+
+## 1.62.25 (2026-12-07)
+- Fixed: after a Craft, the Workshop's list under Favorite Items jumped and came straight back (seen on a phone).
+  The Toolkit's lines now go in before the redrawn page is shown, not a frame after.
+
 ## 1.62.24 (2026-12-06)
 - The daily reset reminder now comes 15 minutes before the reset, not after it, so there's time to use up what's at
   its cap before the reset adds more ("Daily reset at 10:00 PM", in your own clock's time). A time you set yourself

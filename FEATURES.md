@@ -295,6 +295,24 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 
 ---
 
+## Workshop Sort
+
+**Where:** the Workshop, on the "Craftable Items" line.
+
+**What you see:** a "Sort" button that says how the list is sorted now ("Sort: Mastery to go ↑"). Tap it for a box
+in the middle of the screen: lowest or highest first, then what to sort by (the game's order, Name, Silver, Mastery
+to go, Mastery Progress, You have, Can craft). Items with no value for the way you picked go to the end. The rows
+are the game's own, only in another order.
+
+**Settings (in the box, not on the settings page):**
+- Lowest first or highest first
+- Sort Favorite Items too (off: they keep the game's order, which you set with its "Adjust Order")
+- Ones you can craft now first
+
+**Data:** the Workshop page itself and your Mastery Progress. No requests.
+
+---
+
 ## Mining
 
 **Where:** the Mines list, each mine and its location page.
