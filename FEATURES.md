@@ -5,7 +5,7 @@ Every feature, and each part of it, can be switched on or off on the **FarmRPG T
 (Farm, Kitchen and meals, Town, Explore, fish and mine, Townsfolk and quests, Items and mastery, The Toolkit): tap a
 category to see its features, each with its switch on its row, and tap a feature's name to see its options ("Open
 all" / "Fold all" and a search box at the top). Every feature's reminders are together in the **Reminders** section
-at the top of that page.
+at the top of that page, with the voice's volume (10% to 100%) first.
 Each feature below has the same parts:
 
 - **Where:** the game pages it adds to.

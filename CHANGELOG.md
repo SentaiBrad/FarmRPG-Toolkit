@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.62.16 (2026-12-06)
+- Reminders: "Voice volume" at the top of the Reminders section on the settings page, 10% to 100%, for every reminder
+  given with a voice. Picking one says "Voice volume" at that volume.
+
 ## 1.62.15 (2026-12-06)
 - The daily reset reminder, with no time set, comes 15 minutes after the reset instead of at it (the game is down
   for the first 10 minutes). A time you set is on your own clock, as before.
