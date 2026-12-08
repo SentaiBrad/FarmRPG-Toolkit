@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.63.5 (2026-12-07)
+- Meal Reminders: a pinned Food list is small. One line per meal (name, state, Eat), without the text of what each
+  meal does (ⓘ still opens it), and only as wide as it needs.
+
+## 1.63.4 (2026-12-07)
+- Meal Reminders: the Food list's Eat button is there while a meal is running too, so you can eat more of it, and it
+  lets you eat several at once. Tap Eat, pick how many (−, +, or 1, 2, 3, 5, 10, Max), then the green "Use 3× …"
+  button sends it, as the game's own item page does. Nothing is eaten before that tap. Needs the Quick Meals perk,
+  as before.
+
 ## 1.63.3 (2026-12-07)
 - Item Uses: on an item's page, "Where to get it" no longer lists sources that give it once and that you've had
   already: a Help Request you've completed, a townsfolk's friendship level you've reached, a Secret Password you've

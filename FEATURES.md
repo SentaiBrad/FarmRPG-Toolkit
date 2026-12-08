@@ -153,12 +153,14 @@ townsfolk mailboxes.
 **What you see:** a "Food" button with how many of the page's meals are running ("Food 2/6"), green when all are,
 orange when one isn't. On a wide screen it also shows a dot per meal and, where there's room, the meals not eaten by
 name and the shortest time left. Tap it for each meal's effect and time left (uses left for Lemon Seltzer), plus
-every other meal that's running; the list's pin keeps it open on every page with a Food button. With the Quick
-Meals perk, eat from the list ("Eat · 461"); the game still asks before eating.
+every other meal that's running; the list's pin keeps it open on every page with a Food button, and a pinned
+list is small: one line per meal, without the text of what it does. With the Quick Meals perk, eat from the list
+("Eat · 461"), also while a meal is running: tap Eat, pick how many, then the green "Use 3× …" button sends it.
+Nothing is eaten before that tap.
 
 **Settings:**
 - Show the word "Food" and the count (off: just the coloured dot)
-- Eat buttons in the list, if you own the Quick Meals perk (the game asks before eating)
+- Eat buttons in the list, if you own the Quick Meals perk (you pick how many, then confirm)
 - Reminder: a meal ran out (off until you choose: in the game, a system notification, with a voice if you like)
 
 **Data:** what's running, from Home and the Quick Meals panel.
