@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.63.3 (2026-12-07)
+- Item Uses: on an item's page, "Where to get it" no longer lists sources that give it once and that you've had
+  already: a Help Request you've completed, a townsfolk's friendship level you've reached, a Secret Password you've
+  entered. They're counted in one entry, "N already received"; hover or tap it to see each one.
+
+## 1.63.2 (2026-12-07)
+- Library Hints: a Secret Password you enter at the Post Office leaves the list of ones you haven't entered at
+  once, without opening your Password Log. It's taken off when the Post Office's own "Remaining" goes down.
+
 ## 1.63.1 (2026-12-07)
 - Sell Unlocked Fish is faster: three fish are sold at a time, not one after another (about 0.4 s for eight fish,
   from over a second). It still stops if the game refuses one.

@@ -93,7 +93,9 @@ open it, and in the background only when something changed.
   is read when you open your farm. Then drops (exploring, fishing, mining, farming), containers and the open shops
   that sell them, crafting, cooking, shops, the Flea Market, Borgen's Camp (its Ancient Coin price and when it was
   last sold; every week known in the tooltip), Help Request rewards, townsfolk and pet rewards, the Tower, the Temple,
-  and more.
+  and more. A source that gives it once and that you've had already (a Help Request you've completed, a townsfolk's
+  friendship level you've reached, a Secret Password you've entered) isn't listed: those are counted in one entry,
+  "N already received", and hovering or tapping it names each one.
 - **Museum:** "not in your collection yet", only for items missing from your Museum.
 - **More:** links to the item's Library page (when it has one) and its buddy.farm page.
 
@@ -399,11 +401,12 @@ a story comes from the pages you open; nothing is requested.
 - Temple: "Something Strange" (the Cursed Effigy)
 - Farmhouse: where the locked PIES's Pie Machine comes from
 - Post Office: the Secret Passwords you haven't entered. Tap one and it's put in the Password box for you (no copy
-  and paste); Submit Password stays yours to press
+  and paste); Submit Password stays yours to press. One you enter leaves the list at once
 
 **Settings:** each of the three above.
 
-**Data:** the Library and buddy.farm; which passwords you've entered, from your Password Log.
+**Data:** the Library and buddy.farm; which passwords you've entered, from your Password Log and, after
+that, from each one you enter at the Post Office.
 
 ---
 
