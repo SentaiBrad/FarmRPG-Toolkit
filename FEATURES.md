@@ -5,7 +5,11 @@ Every feature, and each part of it, can be switched on or off on the **FarmRPG T
 (Farm, Kitchen and meals, Town, Explore, fish and mine, Townsfolk and quests, Items and mastery, The Toolkit): tap a
 category to see its features, each with its switch on its row, and tap a feature's name to see its options ("Open
 all" / "Fold all" and a search box at the top). Every feature's reminders are together in the **Reminders** section
-at the top of that page, with the voice's volume (10% to 100%) first.
+at the top of that page, with the voice's volume (10% to 100%) first. The game's Android and iOS apps send their own
+notifications for some of the same moments (crops grown, cooking done, ready to stir, taste and season): those
+reminders say so there, with whether the game's own one is on or off (read from the game's Change Notification
+Settings when you open that page). The game's notifications don't reach a browser, so the Toolkit's reminders are
+given as before; a reminder is left to the game only where the game's own one is on and reaches the same device.
 Each feature below has the same parts:
 
 - **Where:** the game pages it adds to.

@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.63.7 (2026-12-08)
+- The game's Android and iOS apps (2.0.0, beta) now send their own notifications, some for the same moments as the
+  Toolkit's reminders: crops grown, cooking done, and ready to stir, taste and season. In the Toolkit's settings,
+  each of those reminders now says so, with whether the game's own one is on or off (read from the game's Change
+  Notification Settings whenever you open that page) and a link to it.
+- Nothing changes in a browser: the game's notifications only reach the apps, so the Toolkit's reminders are given as
+  before. Where the game's own notification is on and reaches the same device as the Toolkit, that reminder is left
+  to the game, so it never comes twice.
+- Debug report: a line for the game's own notifications (the app's bridge, and what Change Notification Settings
+  showed).
+
+## 1.63.6 (2026-12-08)
+- For the game's December 8th update: the new items (Candy Cane Pickaxe, Santa's Coal Mine Charm, Holly, the seven
+  new shields and gauntlets and their recipes) and Santa's Coal Mine are in the Toolkit's data.
+- Mining: each mine's next rewards floor now comes from that mine's own list. Mines go on to floors 1,250, 1,500,
+  1,750 and 2,000, and Santa's Coal Mine has its own floors (one at 750, the last at 1,000) and its Charms Active.
+
 ## 1.63.5 (2026-12-07)
 - Meal Reminders: a pinned Food list is small. One line per meal (name, state, Eat), without the text of what each
   meal does (ⓘ still opens it), and only as wide as it needs.
