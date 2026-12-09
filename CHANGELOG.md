@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.63.9 (2026-12-08)
+- Place Counts in the mines: under Mining Floor Rewards and Auto-Excavation, everything the mine gives (its "Things found
+  here") with your count "have / cap", red at your cap, the same card as when exploring and fishing. Counts follow
+  each item deposit and item you dig up, and are read again 10 seconds after your last one (not again with each new
+  floor the game loads). New option "In the mines too" (on).
+- Mining: a mine's page is a little tighter (above and below the grid, under Current Floor, and the empty lines at
+  the bottom), so more fits on screen. On a phone, slim lines: Current Floor, Charms Active, Items Left and
+  Attempts Left on two short lines beside a smaller picture, Pickaxes, Explosives and Bombs on one line each, so the
+  Toolkit's card shows without scrolling (even with a 7 x 7 grid). New option, on.
+- Place Counts' card (everywhere): a little less space above it and inside its tiles.
+
 ## 1.63.8 (2026-12-08)
 - Locksmith: on a screen wider than a phone, every container's items now sit in the columns beside the game's
   lines, the first one too, with "Gives" (or "176 give 176 picks, each one of") on its own above them. Every row

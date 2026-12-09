@@ -332,6 +332,9 @@ are the game's own, only in another order.
 - Mines list: each mine's next rewards floor
 - Mines list: each mine's Charms Active
 - A mine and its location page: next rewards on the "Mining Floor Rewards" link
+- A mine: a little less space between the game's parts (above and below the grid, and at the bottom), so more fits
+  on screen; on a phone, slim lines above and below the grid (the numbers on two short lines, the tool buttons on
+  one line each)
 
 **Data:** reward floors from the Library; floors and charms from the pages you open.
 
@@ -471,11 +474,12 @@ that gives the item marked (see Adventure Guide).
 ## Place Counts
 
 **Where:** an exploring place's screen (the one with Continue), under the game's buttons, and a fishing spot's screen,
-under the game's buttons there (Feed Fish, or the "BITING ends in" countdown).
+under the game's buttons there (Feed Fish, or the "BITING ends in" countdown), and a mine's screen, under Mining
+Floor Rewards and Auto-Excavation.
 
 **What you see:** everything that place gives, in the game's own order, with your count "have / cap", red at your
-cap. Each item links to its page. Counts change with every explore or catch, from what the game's reply says you
-found, and your inventory is read 10 seconds after your last one.
+cap. Each item links to its page. Counts change with every explore, catch or find in a mine (an item deposit, or an
+item you finish digging up), from what the game's reply says you found, and your inventory is read 10 seconds after your last one.
 
 Your Craftworks crafts on the game's side while you play, and the game doesn't say what it used. Once you've opened
 your Craftworks page, the Toolkit works out what it used and made (with your Resource Saver, as the Workshop states
@@ -492,13 +496,14 @@ sold…" then shows as the game's note at the top, which goes away by itself.
 
 **Settings:**
 - At fishing spots too
+- In the mines too
 - At fishing spots: a "Sell Unlocked Fish from (the place)" button
 - Layout on a wide screen: Tiles (picture, name, count) or List (two columns)
 - Layout on a phone: Pictures (picture and count; names in tooltips) or List
 
 **Data:** the place's own info page ("Things found here"), read when you open it; in the background only the first
 time you visit a place, at the start of a new month, or when you find something not on its list (an event item).
-Your counts: your inventory, read when you open the place and 10 seconds after you stop exploring or fishing; in
+Your counts: your inventory, read when you open the place and 10 seconds after you stop exploring, fishing or mining; in
 between, the game's own replies.
 
 ---
