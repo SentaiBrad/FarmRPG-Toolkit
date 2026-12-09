@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.63.8 (2026-12-08)
+- Locksmith: on a screen wider than a phone, every container's items now sit in the columns beside the game's
+  lines, the first one too, with "Gives" (or "176 give 176 picks, each one of") on its own above them. Every row
+  looks the same, and a long lead-in no longer pushes the list out and leaves empty rows. A little more room
+  between the rows of items.
+
 ## 1.63.7 (2026-12-08)
 - The game's Android and iOS apps (2.0.0, beta) now send their own notifications, some for the same moments as the
   Toolkit's reminders: crops grown, cooking done, and ready to stir, taste and season. In the Toolkit's settings,
