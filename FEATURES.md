@@ -240,6 +240,7 @@ the Toolkit tag on the "Show:" line has the page's settings right there.
 **Settings:**
 - All Pet Items as cards
 - Layout on a wide screen: Tiles (picture, name, count) or List (two columns)
+- Card size: Extra small, Small (starts here), Large or Extra large
 - Layout on a phone: Pictures (picture and count; names in tooltips) or List
 
 **Data:** your counts, read when the page opens and when you come back to it; collecting one item takes your new
@@ -520,6 +521,7 @@ sold…" then shows as the game's note at the top, which goes away by itself.
 - At the Post Office: your counts of the items in your mailbox
 - At fishing spots: a "Sell Unlocked Fish from (the place)" button
 - Layout on a wide screen: Tiles (picture, name, count) or List (two columns)
+- Card size: Extra small, Small (starts here), Large or Extra large
 - Layout on a phone: Pictures (picture and count; names in tooltips) or List
 
 **Data:** the place's own info page ("Things found here"), read when you open it; in the background only the first

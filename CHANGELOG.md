@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.64.2 (2026-12-09)
+- Card size, for either layout: Extra small, Small (the size so far), Large or Extra large, on Place Counts' cards and
+  the All Pet Items cards. In each card's gear, right after the layout, and in the settings. On a phone the Found
+  buttons stay big enough for a finger at every size; at Large and Extra large, pictures go two across.
+
 ## 1.64.1 (2026-12-09)
 - Pet Items: the All Pet Items page as cards, like Place Counts (tiles or a list; pictures or a list on a phone),
   each with your count "have / cap" and the game's own "Found" button, which collects as always (the game's search
