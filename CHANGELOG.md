@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.64.3 (2026-12-09)
+- Faster pages, the Workshop most of all (after a Craft too): the Toolkit's own additions no longer set off another
+  look at the page. Each time the game drew a page, the Toolkit went over it 4 or 5 times in a row (about 100 ms each
+  on the Workshop); now once.
+- Debug report: "Slowest parts of a page check", the parts of the Toolkit that took the most time since the page
+  loaded, and on which page.
+
 ## 1.64.2 (2026-12-09)
 - Card size, for either layout: Extra small, Small (the size so far), Large or Extra large, on Place Counts' cards and
   the All Pet Items cards. In each card's gear, right after the layout, and in the settings. On a phone the Found
