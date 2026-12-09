@@ -28,7 +28,7 @@ Each feature below has the same parts:
 | [Meal Reminders](#meal-reminders) | A "Food" button where a meal helps |
 | [Locksmith Rewards](#locksmith-rewards) | What your containers give |
 | [Flea Market](#flea-market) | Bundles, other sources, your counts |
-| [Pet Items](#pet-items) | Items over your cap first |
+| [Pet Items](#pet-items) | All Pet Items as cards, items over your cap first |
 | [Temple Helper](#temple-helper) | Chain progress and amount buttons |
 | [Mastery](#mastery) | Your mastery against the next target |
 | [Crop Amounts](#crop-amounts) | What a planting gives, grow times, counts |
@@ -228,14 +228,22 @@ each thing on sale now that wasn't there the last time you looked, until the sho
 
 ## Pet Items
 
-**Where:** the All Pet Items page, with the Inventory Monitor perk.
+**Where:** the All Pet Items page.
 
-**What you see:** a "Sort: Over max first" toggle next to the game's filter: the items that would go over your cap
-first, every item still shown.
+**What you see:** the items as cards, like Place Counts (tiles or a two-column list; pictures or a list on a phone),
+each with its picture, name, the pet it's from, your count "have / cap" and the game's own "Found" button, which
+collects it exactly as before (the game's search and Show filter work as always). With the Inventory Monitor perk, an
+item is red when collecting it would go over your cap (as the game marks it) and a "Sort: Over max first" toggle next
+to the game's filter puts those first, every item still shown; without the perk, red at your cap. The gear next to
+the Toolkit tag on the "Show:" line has the page's settings right there.
 
-**Settings:** none apart from switching the feature on or off.
+**Settings:**
+- All Pet Items as cards
+- Layout on a wide screen: Tiles (picture, name, count) or List (two columns)
+- Layout on a phone: Pictures (picture and count; names in tooltips) or List
 
-**Data:** your counts, read when the page opens and when you come back to it.
+**Data:** your counts, read when the page opens and when you come back to it; collecting one item takes your new
+count from the game's reply.
 
 ---
 

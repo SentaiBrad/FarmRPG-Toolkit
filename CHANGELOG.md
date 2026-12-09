@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.64.1 (2026-12-09)
+- Pet Items: the All Pet Items page as cards, like Place Counts (tiles or a list; pictures or a list on a phone),
+  each with your count "have / cap" and the game's own "Found" button, which collects as always (the game's search
+  and Show filter work as before). Red when collecting would go over your cap with the Inventory Monitor perk, else
+  red at your cap. A gear by the Toolkit tag on the "Show:" line has the page's settings: the layout, and cards on or
+  off. New option, on. Collecting one item takes your new count from the game's reply, so the same item from
+  another pet shows it at once.
+
 ## 1.64.0 (2026-12-09)
 - Settings right on the page: a gear on each count card ("Things found here" and the new ones below) opens the
   card's own settings in a box, how it looks first (Tiles or List, or on a phone Pictures or List), then whether it
