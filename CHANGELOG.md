@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.64.0 (2026-12-09)
+- Settings right on the page: a gear on each count card ("Things found here" and the new ones below) opens the
+  card's own settings in a box, how it looks first (Tiles or List, or on a phone Pictures or List), then whether it
+  shows on that kind of page. A change shows at once. The start of a gear on every page the Toolkit touches.
+- Place Counts at your farm buildings: under the game's "About" part, what the building makes with your count
+  "have / cap", red at your cap (Chicken Coop, Cow Pasture, Duck Pond, Raptor Pen, Hay Field, Ironworks, Quarry,
+  Steelworks, Trout Farm, Vineyard, Worm Habitat, and the Sawmill's Board, Wood and Oak). What the game's page
+  already counts (the Feed, Flour and Sugar Cane Mills, the Orchard, the Sawmill's pine boards) is left to the game.
+  New option, on.
+- Place Counts at the Post Office: above "Your Mailbox", your count of each item waiting, red when collecting it
+  would take you over your cap. New option, on.
+
+## 1.63.10 (2026-12-09)
+- Mining on a phone: Pickaxes, Explosives and Bombs are back to a finger-sized height (one line each, 44px), and
+  Mining Floor Rewards and Auto-Excavation keep the game's own height, so they're easy to tap.
+
 ## 1.63.9 (2026-12-08)
 - Place Counts in the mines: under Mining Floor Rewards and Auto-Excavation, everything the mine gives (its "Things found
   here") with your count "have / cap", red at your cap, the same card as when exploring and fishing. Counts follow

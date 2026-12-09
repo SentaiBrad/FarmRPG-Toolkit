@@ -32,6 +32,7 @@ Each feature below has the same parts:
 | [Temple Helper](#temple-helper) | Chain progress and amount buttons |
 | [Mastery](#mastery) | Your mastery against the next target |
 | [Crop Amounts](#crop-amounts) | What a planting gives, grow times, counts |
+| [Workshop Sort](#workshop-sort) | The Workshop's recipes in the order you pick |
 | [Mining](#mining) | Next reward floors and charms |
 | [Unlock Goals](#unlock-goals) | Where each part of an unlock comes from |
 | [Adventure Guide](#adventure-guide) | Pick an ending of a Redbrook Adventure and see which choice to press |
@@ -39,7 +40,7 @@ Each feature below has the same parts:
 | [Quiz Answers](#quiz-answers) | The answer to each quiz question |
 | [Wishing Well](#wishing-well) | What a toss can give, and the chances |
 | [Help Requests](#help-requests) | What each request still needs, on the list |
-| [Place Counts](#place-counts) | Your counts of what a place gives, while you explore or fish |
+| [Place Counts](#place-counts) | Your counts of what a place gives, while you explore, fish or mine |
 | [Compact Buttons](#compact-buttons) | Shorter game buttons on a wide screen |
 | [buddy.farm Links](#buddyfarm-links) | buddy.farm for every place, quest, pet and townsfolk |
 | [Enter for Yes](#enter-for-yes) | Enter presses Yes in the game's Yes / Cancel popups, and OK |
@@ -475,7 +476,17 @@ that gives the item marked (see Adventure Guide).
 
 **Where:** an exploring place's screen (the one with Continue), under the game's buttons, and a fishing spot's screen,
 under the game's buttons there (Feed Fish, or the "BITING ends in" countdown), and a mine's screen, under Mining
-Floor Rewards and Auto-Excavation.
+Floor Rewards and Auto-Excavation. Also your farm buildings, under the game's "About" part, and the Post Office,
+above "Your Mailbox".
+
+At a farm building, the card shows what it makes (the Library's lists), leaving out anything the game's page already
+counts for you: the Feed, Flour and Sugar Cane Mills and the Orchard say how many you have, so they show only what
+they don't count (the Feed Mill's Gold Feed) or no card at all; the Sawmill counts its pine boards, so the card has
+Board, Wood and Oak. At the Post Office, the card shows each item waiting in your mailbox, red when collecting it
+would take you over your cap.
+
+The gear next to the card's title opens its settings right there: how it looks (on a wide screen or a phone,
+whichever you're on), then whether it shows on that kind of page. A change shows at once.
 
 **What you see:** everything that place gives, in the game's own order, with your count "have / cap", red at your
 cap. Each item links to its page. Counts change with every explore, catch or find in a mine (an item deposit, or an
@@ -497,6 +508,8 @@ sold…" then shows as the game's note at the top, which goes away by itself.
 **Settings:**
 - At fishing spots too
 - In the mines too
+- At your farm buildings: what each makes (only what the game's page doesn't count already)
+- At the Post Office: your counts of the items in your mailbox
 - At fishing spots: a "Sell Unlocked Fish from (the place)" button
 - Layout on a wide screen: Tiles (picture, name, count) or List (two columns)
 - Layout on a phone: Pictures (picture and count; names in tooltips) or List
