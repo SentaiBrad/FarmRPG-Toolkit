@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.64.6 (2026-12-11)
+- Post Office: each item on the "In your mailbox" card has its own "Collect N" button, so you can collect what
+  won't go over your cap and leave the red ones. It collects that item's rows in the game's list (one per sender)
+  with the game's own collect, one after another. Your counts are read right after collecting (one read for several).
+
+## 1.64.5 (2026-12-11)
+- Post Office: with the Toolkit's "In your mailbox" card on top, the game's mailbox list below it starts folded, from
+  its first item to its last, under one line ("137 items in the list, counted above · Show the list"). Collect All
+  Mail Items stays in view and works as always; tap the line to open the list (remembered).
+
+## 1.64.4 (2026-12-11)
+- Fewer requests on every page the game reloads after an action (the Locksmith after Open, the Vat after GO, a
+  shop after a buy, Collect All): when the action's reply already kept your counts, the reloaded page no longer reads
+  your inventory again (the Locksmith read it after every opening).
+- Count cards in List layout show the whole item name, on two lines when it's long, instead of cutting it with "…".
+
 ## 1.64.3 (2026-12-09)
 - Faster pages, the Workshop most of all (after a Craft too): the Toolkit's own additions no longer set off another
   look at the page. Each time the game drew a page, the Toolkit went over it 4 or 5 times in a row (about 100 ms each

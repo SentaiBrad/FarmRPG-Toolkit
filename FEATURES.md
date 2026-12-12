@@ -492,7 +492,8 @@ At a farm building, the card shows what it makes (the Library's lists), leaving 
 counts for you: the Feed, Flour and Sugar Cane Mills and the Orchard say how many you have, so they show only what
 they don't count (the Feed Mill's Gold Feed) or no card at all; the Sawmill counts its pine boards, so the card has
 Board, Wood and Oak. At the Post Office, the card shows each item waiting in your mailbox, red when collecting it
-would take you over your cap.
+would take you over your cap, and the game's list below starts folded from its first item to its last (Collect All
+Mail Items stays in view; tap the line to open the list, remembered).
 
 The gear next to the card's title opens its settings right there: how it looks (on a wide screen or a phone,
 whichever you're on), then whether it shows on that kind of page. A change shows at once.
