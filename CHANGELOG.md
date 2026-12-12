@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.7 (2026-12-11)
+- Post Office: an item's Collect is quicker. Each sender's row goes as soon as the game has taken the last one away
+  (was a fixed wait of more than half a second each), and your counts are read once at the end, not after every row.
+
 ## 1.64.6 (2026-12-11)
 - Post Office: each item on the "In your mailbox" card has its own "Collect N" button, so you can collect what
   won't go over your cap and leave the red ones. It collects that item's rows in the game's list (one per sender)
