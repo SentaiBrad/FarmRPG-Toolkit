@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.64.8 (2026-12-11)
+- A change in the settings (the settings page or a page's gear) now shows at once on the pages already open, in
+  every feature. Some (the Locksmith, Mastery, the Temple, the Flea Market and more) could keep a line drawn the old
+  way until something else changed.
+- Features find "the list under this title" the same safe way everywhere, so a Toolkit card or a new game line
+  between a title and its list no longer hides a feature's lines (Mastery's recipe page, Unlock Goals, the
+  Locksmith's item page, Help Requests, Workshop Sort, Library Hints, Food Enhancement, the Adventure Guide,
+  Friendship Gifts, farm buildings).
+- A folded box opens and folds right on every page that hands it over directly.
+- Quicker pages: the Food button no longer measures the top bar on every look at the page, and the Locksmith lays
+  out its rows in one go.
+
 ## 1.64.7 (2026-12-11)
 - Post Office: an item's Collect is quicker. Each sender's row goes as soon as the game has taken the last one away
   (was a fixed wait of more than half a second each), and your counts are read once at the end, not after every row.
