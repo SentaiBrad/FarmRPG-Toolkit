@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.64.11 (2026-12-17)
+- Santa's Coal Mine: the Candy Cane Pickaxe's page now says "Mining in Santa's Coal Mine". A pickaxe's mine is
+  read from the game's own words on its page ("This pickaxe can be used to mine at ..."), so a mine the Library
+  hasn't caught up with is covered as soon as you open its pickaxe.
+- A mine's "Mining Floor Rewards" link: the game says "Next at 150 floors" there itself now, so the Toolkit's line
+  is left out where it does.
+- Friendship Gifts' note on item pages (who loves, likes or hates it) shows again: the game now puts Item Details'
+  list inside a card, and every feature that looks for "the list under a title" finds it there too.
+- Seen in the game, not in the Toolkit's data (Debug report): new adventures, Schoolhouse quizzes and pets are noted
+  too, from the pages you open.
+- The House of Cards suits in Item Uses come from the game data, no longer typed in.
+
 ## 1.64.10 (2026-12-17)
 - Debug report: every system notification a reminder tries is listed (the last 20) with what became of it: made,
   shown by the browser, refused, or not made because notifications aren't allowed, and whether the game was on
