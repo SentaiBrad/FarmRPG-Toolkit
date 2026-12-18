@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.64.10 (2026-12-17)
+- Debug report: every system notification a reminder tries is listed (the last 20) with what became of it: made,
+  shown by the browser, refused, or not made because notifications aren't allowed, and whether the game was on
+  screen. So a notification that never arrives says why.
+- Adventure Guide: a guide never stays stuck on. When the story ends, the guide ends with it, whether it went to
+  plan or not (cut short, off the path, or a step you said you'd done); the ending is ticked only when every step
+  was pressed as marked. If you leave right after pressing the path's last choice, before the ending's page shows,
+  the ending is still finished and ticked. "Lost its place" no longer offers "I'm back at step" with no step.
+
 ## 1.64.9 (2026-12-17)
 - Game data brought up to date with the Library and buddy.farm (December): Bumble, the townsfolk in Town for a
   while, with his loves, likes, hates and friendship rewards; the new Frozen Fishing fish (Frozen Slimeback, Frozen
