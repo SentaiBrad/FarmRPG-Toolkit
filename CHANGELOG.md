@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.64.9 (2026-12-17)
+- Game data brought up to date with the Library and buddy.farm (December): Bumble, the townsfolk in Town for a
+  while, with his loves, likes, hates and friendship rewards; the new Frozen Fishing fish (Frozen Slimeback, Frozen
+  Boghead Snapper, Frozen Lavos Shard); Santa's Coal Mine's drops; recipes, containers and other sources corrected.
+- Townsfolk who are only in Town for a while: the Toolkit's lists of who loves, likes or hates an item (item pages,
+  Item Uses, Friendship Levels' note) name only the townsfolk the game has now, read from Friendship Levels when you
+  open it. One who leaves drops off those lists; one who arrives shows as soon as the Toolkit's data has them.
+- Opening containers (the Locksmith, or Open on a bag's own page): the containers you opened, and their keys, now
+  leave your counts at once, exactly as many as you opened. Since 1.64.4 they could stay counted until your
+  inventory was read again.
+- Debug report: the townsfolk the game lists and anyone the data has who isn't listed now; a townsfolk the game shows
+  that the data doesn't have is noted under "Seen in the game, not in the Toolkit's data".
+
 ## 1.64.8 (2026-12-11)
 - A change in the settings (the settings page or a page's gear) now shows at once on the pages already open, in
   every feature. Some (the Locksmith, Mastery, the Temple, the Flea Market and more) could keep a line drawn the old
