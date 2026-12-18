@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.64.13 (2026-12-17)
+- Farm buildings: the count card no longer repeats what the building's own page already counts. The Orchard says
+  "Apples in Inventory: 4,308" itself, but its words sit in two parts with no space between them, so the Toolkit
+  didn't see it and showed Apples, Oranges and Lemons again.
+
 ## 1.64.12 (2026-12-17)
 - Exploring places are a little tighter on a wider screen, so more of the "Things found here" card shows without
   scrolling: the game's Continue, Eat and Drink rows lose their extra padding (on a phone they keep their
