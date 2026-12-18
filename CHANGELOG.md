@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.64.12 (2026-12-17)
+- Exploring places are a little tighter on a wider screen, so more of the "Things found here" card shows without
+  scrolling: the game's Continue, Eat and Drink rows lose their extra padding (on a phone they keep their
+  finger-sized height), and the card's title sits closer. Place Counts' new option "tight", on by default.
+- The mine's tighter spacing (Mining "tight") now comes from the same shared piece; it looks the same.
+
 ## 1.64.11 (2026-12-17)
 - Santa's Coal Mine: the Candy Cane Pickaxe's page now says "Mining in Santa's Coal Mine". A pickaxe's mine is
   read from the game's own words on its page ("This pickaxe can be used to mine at ..."), so a mine the Library
