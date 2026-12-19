@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.64.14 (2026-12-18)
+- Events: a "+10% Friendship" bonus (the December event, 12/20-12/31) is now counted in Friendship Gifts' XP, as
+  "+10% Friendship XP" already was. Mastery's event bonus was counted already.
+- Game data refreshed for update 685 (December 18).
+
 ## 1.64.13 (2026-12-17)
 - Farm buildings: the count card no longer repeats what the building's own page already counts. The Orchard says
   "Apples in Inventory: 4,308" itself, but its words sit in two parts with no space between them, so the Toolkit
