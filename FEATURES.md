@@ -546,7 +546,8 @@ between, the game's own replies.
 **What you see:** the game's big buttons are shorter (48px instead of 60 and more), so more of the page fits: Sell
 Unlocked Fish, Large Net and LN x10 share a row with Feed Fish. Every button stays, does the same thing and keeps its
 colour and words. With no Fish Flakes the game leaves Feed Fish out: a dashed placeholder keeps its place ("Feed
-Fish · 0 Left") and opens the Fish Flakes page. On a phone nothing changes.
+Fish · 0 Left") and opens the Fish Flakes page. On a phone the buttons keep the game's sizes. During Frozen Fishing,
+the thermometer and what you caught stay in one place instead of sliding with every catch, on a phone too.
 
 **Settings:**
 - Fishing: Sell Unlocked Fish, Large Net, LN x10 and Feed Fish in one row

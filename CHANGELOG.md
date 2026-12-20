@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.20 (2026-12-20)
+- Compact Buttons: during Frozen Fishing, the thermometer and what you caught stay in one place. They slid sideways with
+  every catch or net, and the thermometer jumped to the middle in between. On a phone too.
+
 ## 1.64.19 (2026-12-19)
 - Adventure Guide: the guide keeps up where the Library's path differs from the game (found by playing Late Nights and
   Lost Reindeer through):
