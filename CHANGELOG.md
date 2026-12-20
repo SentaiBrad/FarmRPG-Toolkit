@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.22 (2026-12-20)
+- Place Counts: a place's "Things found here" list is read again on the first visit each game day, not each month,
+  so an event's items (Frozen Fishing's fish) show from the day it starts.
+
 ## 1.64.21 (2026-12-20)
 - The December event's +10% Friendship XP and +10% Mastery are counted. Home lists them in one sentence ("+10% Skill
   XP, Friendship XP and Mastery"), and only the first was read, so gift XP and mastery gains were 10% short.

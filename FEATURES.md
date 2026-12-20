@@ -533,7 +533,7 @@ sold…" then shows as the game's note at the top, which goes away by itself.
 - Layout on a phone: Pictures (picture and count; names in tooltips) or List
 
 **Data:** the place's own info page ("Things found here"), read when you open it; in the background only the first
-time you visit a place, at the start of a new month, or when you find something not on its list (an event item).
+time you visit a place, the first time each game day, or when you find something not on its list (an event item).
 Your counts: your inventory, read when you open the place and 10 seconds after you stop exploring, fishing or mining; in
 between, the game's own replies.
 
