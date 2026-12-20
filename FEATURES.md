@@ -179,7 +179,8 @@ Nothing is eaten before that tap.
 **What you see:**
 - **Locksmith:** totals of the gold and valuable items your containers give (tap one to filter the list), and a line
   under each container saying what the amount in its box gives (red when it's more than you have). A grab bag gives
-  one random pick per bag. On a wide screen the first item sits after "Gives" and the rest in columns beside the
+  one random pick per bag; for several, each item shows the most they could give ("7 give random picks, up to 175
+  Gold Cucumber"). On a wide screen the first item sits after "Gives" and the rest in columns beside the
   game's own lines; on a phone they're all on one line, showing pictures and amounts when the names don't fit. An
   item turns red when what the container gives would take you over your cap. Ancient Coins say where opening leaves
   you against your cap ("500 → 1,728 / 5,078").
@@ -189,7 +190,7 @@ Nothing is eaten before that tap.
 **Settings:**
 - Totals at the top (tap one to filter the list)
 - A line under each container saying what the amount in its box gives (red when it's more than you have)
-- What grab bags can give (one random pick per bag)
+- What grab bags can give (one random pick per bag; for several, the most of each item they could give)
 - On a container's item page: what all of yours give
 - In shops: what a container on sale holds, and its worth at Flea Market prices
 

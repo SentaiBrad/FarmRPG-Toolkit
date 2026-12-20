@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.64.15 (2026-12-19)
+- Locksmith: a grab bag's items now follow the amount in its box. For more than one bag, each item shows the most
+  they could give ("7 give random picks, up to 175 Gold Cucumber"), and turns red when that would take you over your
+  cap. Before, every item kept one bag's range however many you were opening, and only one bag was checked.
+
 ## 1.64.14 (2026-12-18)
 - Events: a "+10% Friendship" bonus (the December event, 12/20-12/31) is now counted in Friendship Gifts' XP, as
   "+10% Friendship XP" already was. Mastery's event bonus was counted already.
