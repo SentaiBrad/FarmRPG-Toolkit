@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.21 (2026-12-20)
+- The December event's +10% Friendship XP and +10% Mastery are counted. Home lists them in one sentence ("+10% Skill
+  XP, Friendship XP and Mastery"), and only the first was read, so gift XP and mastery gains were 10% short.
+
 ## 1.64.20 (2026-12-20)
 - Compact Buttons: during Frozen Fishing, the thermometer and what you caught stay in one place. They slid sideways with
   every catch or net, and the thermometer jumped to the middle in between. On a phone too.
