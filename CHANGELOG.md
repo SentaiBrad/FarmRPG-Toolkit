@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.64.19 (2026-12-19)
+- Adventure Guide: the guide keeps up where the Library's path differs from the game (found by playing Late Nights and
+  Lost Reindeer through):
+  - A step the Library shortens is recognised: "ENTER TRADING POST" marks "Enter the trading post", "BEGIN LURE" marks
+    "Begin your cozy lure". Still only when exactly one choice fits.
+  - A step the Library leaves out ("Let's find Comet!" at the start, "Leave" after the stable) is marked when it's
+    the only way on.
+  - When nothing could be marked and you pressed the right choice yourself, the guide moves on with you.
+  - The game's "You have already reached this ending" under a choice no longer hides that choice from the guide.
+- Adventure Guide: a choice the game notes with "You have already reached this ending" is red, guide on or off.
+
 ## 1.64.18 (2026-12-19)
 - Adventure Guide: finished endings stand out: a green "✓ Finished" before the name and a green edge, with the rest
   of the row faded, so the ones you have left are easy to spot.

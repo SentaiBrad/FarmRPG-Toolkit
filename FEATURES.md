@@ -394,9 +394,11 @@ another unlock opens that unlock's own page, with a trail at the top and Back. C
   is marked in the list.
 - "Guide me" on an ending turns the guide on. Then, on each step of the story, a line says the guide is on, which
   ending and which step you're at, and the choice to press is tinted and carries "➜ Step 2 of 4".
-- Nothing is pressed for you, and nothing is guessed. A choice is marked only when its words are the Library's step
-  exactly. When they aren't, the line says what the Library's next step is and marks nothing; "I've done this step"
-  moves the guide on.
+- Nothing is pressed for you, and nothing is guessed. A choice is marked only when it's the only one that fits the
+  Library's step ("BEGIN LURE" is the game's "Begin your cozy lure"), or the only way on where the Library leaves a
+  step out. Otherwise the line says what the Library's next step is and marks nothing; "I've done this step" moves
+  the guide on.
+- A choice the game notes with "You have already reached this ending" is red, with the guide on or off.
 - What the Library says at a step is shown at that step ("do not pick up trout", "a special action is needed here").
 - Press a different choice and the guide says so and stops marking: "I'm back at step 5" starts it again once you've
   walked back, or the adventure's page starts the story over.
