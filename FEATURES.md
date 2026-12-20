@@ -402,10 +402,10 @@ another unlock opens that unlock's own page, with a trail at the top and Back. C
   walked back, or the adventure's page starts the story over.
 - The Temple of Fate changes with the Cursed Effigy Head in your inventory: the guide uses the Library's directions
   for what you have, and says which.
-- An ending you reach with every step pressed as marked is ticked on the adventure's page ("finished with the
-  guide", with the date). The game itself only says how many endings you've reached, not which.
-- Endings you finished without the guide, or before the Toolkit, are marked "✓ finished", worked out from the game's
-  counts and its "Remaining Rewards". When that can't tell which, the list says how many more you've finished.
+- An ending you reach with every step pressed as marked is ticked on the adventure's page ("✓ Finished", "with the
+  guide" and the date), and its row fades. The game itself only says how many endings you've reached, not which.
+- Endings you finished without the guide, or before the Toolkit, are marked "✓ Finished" too, worked out from the
+  game's counts and its "Remaining Rewards". When that can't tell which, the list says how many more you've finished.
 
 **Settings:**
 - Each ending's rewards, folded

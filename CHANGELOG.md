@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.18 (2026-12-19)
+- Adventure Guide: finished endings stand out: a green "✓ Finished" before the name and a green edge, with the rest
+  of the row faded, so the ones you have left are easy to spot.
+
 ## 1.64.17 (2026-12-19)
 - Adventure Guide: endings you finished without the guide, or before the Toolkit, are marked "✓ finished" too. The
   game only says how many you've reached, so which ones is worked out from its counts and its Remaining Rewards
