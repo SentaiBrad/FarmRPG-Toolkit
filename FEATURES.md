@@ -184,6 +184,7 @@ Nothing is eaten before that tap.
   game's own lines; on a phone they're all on one line, showing pictures and amounts when the names don't fit. An
   item turns red when what the container gives would take you over your cap. Ancient Coins say where opening leaves
   you against your cap ("500 → 1,728 / 5,078").
+  After the game's +MAX, "Under cap (28)" fills in the most you can open with nothing going over your cap.
 - **A container's item page:** what all of yours give.
 - **Shops:** what a container on sale holds and its worth at Flea Market prices.
 
@@ -191,6 +192,7 @@ Nothing is eaten before that tap.
 - Totals at the top (tap one to filter the list)
 - A line under each container saying what the amount in its box gives (red when it's more than you have)
 - What grab bags can give (one random pick per bag; for several, the most of each item they could give)
+- An "Under cap" button after +MAX: fills in the most you can open with nothing going over your cap
 - On a container's item page: what all of yours give
 - In shops: what a container on sale holds, and its worth at Flea Market prices
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.64.16 (2026-12-19)
+- Locksmith: a new "Under cap" button after +MAX fills the box with the most you can open before anything turns red,
+  and says how many that is ("Under cap (28)"). When even one could go over your cap it reads "Under cap (0)" in red,
+  and its tooltip names what's in the way. Open stays yours to press. It can be switched off in the settings.
+- Locksmith: your counts are read once per visit for every container, not only when one gives Ancient Coins.
+
 ## 1.64.15 (2026-12-19)
 - Locksmith: a grab bag's items now follow the amount in its box. For more than one bag, each item shows the most
   they could give ("7 give random picks, up to 175 Gold Cucumber"), and turns red when that would take you over your
