@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.64.17 (2026-12-19)
+- Adventure Guide: endings you finished without the guide, or before the Toolkit, are marked "✓ finished" too. The
+  game only says how many you've reached, so which ones is worked out from its counts and its Remaining Rewards
+  (an ending's rewards leave that list when you reach it). Where that can't tell, the list says how many more
+  you've finished instead of guessing.
+- Buddy's Adventure: the Cave Key is shown as good ending 7's reward (from the Library's "To get the cave key").
+
 ## 1.64.16 (2026-12-19)
 - Locksmith: a new "Under cap" button after +MAX fills the box with the most you can open before anything turns red,
   and says how many that is ("Under cap (28)"). When even one could go over your cap it reads "Under cap (0)" in red,
