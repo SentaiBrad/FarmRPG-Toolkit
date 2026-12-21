@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.29 (2026-12-21)
+- Workshop: two buttons at the top left, "Inv Full" and "Missing Res", hide the items that say so (Favorite Items
+  too). They stay in view while you scroll, and your choice is remembered; on a phone they're above the list.
+
 ## 1.64.28 (2026-12-20)
 - Item Uses: when an item's Quick Craft is "Out of" one or two items, a button under that line ("Craft 2,096 Fishing
   Net") crafts it right there, then the page redraws with the game's own box filled in. The number is enough for as

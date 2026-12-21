@@ -32,7 +32,7 @@ Each feature below has the same parts:
 | [Temple Helper](#temple-helper) | Chain progress and amount buttons |
 | [Mastery](#mastery) | Your mastery against the next target |
 | [Crop Amounts](#crop-amounts) | What a planting gives, grow times, counts |
-| [Workshop Sort](#workshop-sort) | The Workshop's recipes in the order you pick |
+| [Workshop Sort](#workshop-sort) | Sort the Workshop's list, and hide what you can't craft now |
 | [Mining](#mining) | Next reward floors and charms |
 | [Unlock Goals](#unlock-goals) | Where each part of an unlock comes from |
 | [Adventure Guide](#adventure-guide) | Pick an ending of a Redbrook Adventure and see which choice to press |
@@ -330,6 +330,10 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 in the middle of the screen: lowest or highest first, then what to sort by (the game's order, Name, Silver, Mastery
 to go, Mastery Progress, You have, Can craft). Items with no value for the way you picked go to the end. The rows
 are the game's own, only in another order.
+
+"Hide: Inv Full · Missing Res" at the top left, in view while you scroll (above the list on a phone or in a narrow
+window): each hides the items whose button says that, Favorite Items too. Both are off to begin with, remembered,
+and on the settings page too.
 
 **Settings (in the box, not on the settings page):**
 - Lowest first or highest first
