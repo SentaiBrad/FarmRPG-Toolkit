@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.64.25 (2026-12-20)
+- Friendship Gifts: a full mailbox no longer confuses it. When a townsfolk's mailbox is full the game turns every
+  Give button into a red "FULL!" one (since update 685 also right after the gift that fills it). The Toolkit then
+  showed 0 on hand in "Big XP gifts", listed items you have as "Not given yet, none on hand", and saved that
+  townsfolk's "already given" list as empty. A list emptied that way is named in the Toolkit menu's Data check until
+  you open that mailbox again.
+
 ## 1.64.24 (2026-12-20)
 - Counts follow the game's newer actions too. More of them now send their request in a way the Toolkit can't read
   the reply of: the ICE Machine (your frozen nets and Snowballs), the Snowball Fight, planting, Borgen's Treasure Hut,
