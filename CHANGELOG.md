@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.64.28 (2026-12-20)
+- Item Uses: when an item's Quick Craft is "Out of" one or two items, a button under that line ("Craft 2,096 Fishing
+  Net") crafts it right there, then the page redraws with the game's own box filled in. The number is enough for as
+  many as your cap and your other materials allow, never past a cap. When you can't craft the missing item either, it
+  says what's short ("Orange Dye: needs 4 more Amber Mire Bloom"). It can be switched off in the feature's settings.
+- Friendship Levels: each row (Super, Loves, Likes, Hates) can be switched on or off, with chips at the top of the
+  page and in the settings. Hates is off to begin with; the others are on.
+
 ## 1.64.27 (2026-12-20)
 - On a phone, everything of the Toolkit's you tap is 44 px tall: buttons that act (Collect, Under cap, Guide me),
   item chips, the count cards' items in every layout, gift icons. Cards and Locksmith rows get taller on a phone.

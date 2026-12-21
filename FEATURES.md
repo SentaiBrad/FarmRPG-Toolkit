@@ -56,7 +56,8 @@ Each feature below has the same parts:
 **What you see:**
 - **Friendship Levels:** each townsfolk's Super Loves, Loves, Likes and Hates as pictures.
   - Loves and likes you've already given are faded; a row where you've given everything is hidden.
-  - Tap Loves, Likes or Hates to fold that row on every card (it stays folded).
+  - "Rows shown" chips at the top switch each row on or off (Super, Loves, Likes, Hates; Hates is off to begin with).
+  - Tap a row's name to fold that row on every card (it stays folded).
   - Townsfolk of the Day has a gold outline and the XP bonus it gives.
   - Four townsfolk per row on wide screens.
 - **A townsfolk's mailbox:** the XP each item gives (Townsfolk of the Day, Over The Moon, event bonuses and your perks
@@ -66,6 +67,7 @@ Each feature below has the same parts:
 
 **Settings:**
 - Loves, likes and hates on Friendship Levels
+- Each row on Friendship Levels: Super Loves, Loves, Likes (on), Hates (off)
 - Four townsfolk per row on Friendship Levels on wide screens (phones keep three)
 - XP, level preview and best-first sorting in mailboxes
 - On item pages: which townsfolk love, like or hate it
@@ -103,11 +105,15 @@ open it, and in the background only when something changed.
   "N already received", and hovering or tapping it names each one.
 - **Museum:** "not in your collection yet", only for items missing from your Museum.
 - **More:** links to the item's Library page (when it has one) and its buddy.farm page.
+- **Quick Craft "Out of":** when the game's Quick Craft is out of one or two items, a button for each ("Craft 2,096
+  Fishing Net") crafts it without leaving the page; the game's own box is then filled in. When you can't craft that
+  item either, it says what's short.
 
 Nothing the game's own page already shows (Givable, Sell Price, Temple of Reward, Cooking Use) is repeated. Tap a
 section's name to fold it on every item. Each place links to its page in the game.
 
-**Settings:** none apart from switching the feature on or off.
+**Settings:**
+- When Quick Craft is out of one or two items: a button that crafts them right there
 
 **Data:** buddy.farm (read the first time you open an item, kept a week) and the Library. Your Museum is read once,
 the first time an item page needs it, then kept current from the counts the Toolkit already reads.
