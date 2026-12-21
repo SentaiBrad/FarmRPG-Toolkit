@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.64.27 (2026-12-20)
+- On a phone, everything of the Toolkit's you tap is 44 px tall: buttons that act (Collect, Under cap, Guide me),
+  item chips, the count cards' items in every layout, gift icons. Cards and Locksmith rows get taller on a phone.
+  One exception: Friendship Levels' gift icons stay small there (three townsfolk share the width; at 44 px the
+  lists grew about four times longer).
+
 ## 1.64.26 (2026-12-20)
 - The December event's +10% Friendship XP and +10% Mastery are counted again. 1.64.21's fix didn't hold: Home names
   the bonuses only in its "Most Recent Update" box, which the Toolkit skipped (it can still announce an event that's
