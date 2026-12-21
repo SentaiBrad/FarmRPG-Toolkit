@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.64.26 (2026-12-20)
+- The December event's +10% Friendship XP and +10% Mastery are counted again. 1.64.21's fix didn't hold: Home names
+  the bonuses only in its "Most Recent Update" box, which the Toolkit skipped (it can still announce an event that's
+  over). That box now counts when it gives dates that include today ("12/20 ... through 12/31"); without dates, or
+  once they've passed, it still doesn't. An "up to +26% Silver" is a ceiling, not today's bonus, and isn't counted.
+- Locksmith: the item columns are laid out for every row at once (about 30 ms for 18 rows, was about 50), exactly
+  as before.
+- The farm's grouped view (one "Watermelon (44)" box per crop) no longer saves the number of boxes as your plots (the
+  Grape Juice Vat used it). Your plot count stays the one from the ordinary view, and the Debug report shows what the
+  grouped view's boxes hold, so it can be read properly.
+- On a phone, the Toolkit's gears, fold labels and show/hide toggles have a finger-sized (44 px) tap area, without
+  growing on screen.
+- The Debug report lists game pages first seen in the last 30 days (after three days of learning the ones you
+  visit), so a page an event adds (the ICE Machine, Bumble's Surprise Wheel) shows the day someone opens it.
+
 ## 1.64.25 (2026-12-20)
 - Friendship Gifts: a full mailbox no longer confuses it. When a townsfolk's mailbox is full the game turns every
   Give button into a red "FULL!" one (since update 685 also right after the gift that fills it). The Toolkit then
