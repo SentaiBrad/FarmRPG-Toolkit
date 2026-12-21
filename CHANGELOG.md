@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.64.23 (2026-12-20)
+- Game data brought up to date from the Library and buddy.farm: which pets bring which items, and at what level; two
+  Museum names; how Coal Storage is unlocked; a quiz no longer named as a source. No new items yet: the December
+  event's new frozen items aren't in either source so far.
+
 ## 1.64.22 (2026-12-20)
 - Place Counts: a place's "Things found here" list is read again on the first visit each game day, not each month,
   so an event's items (Frozen Fishing's fish) show from the day it starts.
