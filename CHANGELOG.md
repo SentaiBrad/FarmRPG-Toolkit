@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.64.24 (2026-12-20)
+- Counts follow the game's newer actions too. More of them now send their request in a way the Toolkit can't read
+  the reply of: the ICE Machine (your frozen nets and Snowballs), the Snowball Fight, planting, Borgen's Treasure Hut,
+  the next mine floor and others. After any of them, your counts are read once (at most one every 3 seconds while
+  you keep tapping). Before, the ICE Machine's nets showed only after something else read your inventory.
+
 ## 1.64.23 (2026-12-20)
 - Game data brought up to date from the Library and buddy.farm: which pets bring which items, and at what level; two
   Museum names; how Coal Storage is unlocked; a quiz no longer named as a source. No new items yet: the December
