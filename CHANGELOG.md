@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.64.30 (2026-12-21)
+- On a phone, item chips (what a bundle or container gives) and the count cards' items are back to their normal size.
+  1.64.27 had made each one 44 px tall, which left big, mostly empty boxes on the Locksmith, in shops and on fishing
+  and exploring pages. Buttons and switches (Under cap, Collect, Hide, Rows shown) are 30 px.
+- On a phone, the farm's gear no longer takes taps meant for the seed menu beside it, and a row's name on Friendship
+  Levels no longer takes taps meant for the row above or below it.
+- Workshop: the "Inv Full" and "Missing Res" buttons could be missing when you opened the page (always on a phone,
+  unless something else on the page changed). They're there from the start on a phone, and right after the page slides
+  in on a wider screen.
+- Item pages on a phone: the small buddy.farm arrow after a Help Request's name no longer covers the end of the name.
+
 ## 1.64.29 (2026-12-21)
 - Workshop: two buttons at the top left, "Inv Full" and "Missing Res", hide the items that say so (Favorite Items
   too). They stay in view while you scroll, and your choice is remembered; on a phone they're above the list.
