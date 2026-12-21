@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.31 (2026-12-21)
+- The Food button could shrink to a dot under the top bar, at the right edge, and stay there. It found its place while
+  the page's title was still sliding in. It waits for the title now, and so do the Workshop's Hide buttons.
+
 ## 1.64.30 (2026-12-21)
 - On a phone, item chips (what a bundle or container gives) and the count cards' items are back to their normal size.
   1.64.27 had made each one 44 px tall, which left big, mostly empty boxes on the Locksmith, in shops and on fishing
