@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.64.32 (2026-12-21)
+- Crop Amounts: a Replant option (off to begin with). With it on, tapping Harvest All on your farm taps Plant All for
+  you 0.6 seconds later. If the game asks "Plant all seeds?", you still answer it. It does nothing unless you tap
+  Harvest All. It replaces the separate "Farm RPG Auto-Replant" script.
+- Workshop: the Sort button on the Craftable Items line is no longer cut off at its edges.
+- One of something reads as one: the Mines list's "1 Charm Active" (was "1 Charms Active"), a bundle's "doesn't sell
+  the 1 thing inside", the Workshop's Hide buttons' tooltip.
+
 ## 1.64.31 (2026-12-21)
 - The Food button could shrink to a dot under the top bar, at the right edge, and stay there. It found its place while
   the page's title was still sliding in. It waits for the title now, and so do the Workshop's Hide buttons.
