@@ -44,6 +44,7 @@ Each feature below has the same parts:
 | [Compact Buttons](#compact-buttons) | Shorter game buttons on a wide screen |
 | [buddy.farm Links](#buddyfarm-links) | buddy.farm for every place, quest, pet and townsfolk |
 | [Enter for Yes](#enter-for-yes) | Enter presses Yes in the game's Yes / Cancel popups, and OK |
+| [Hold to Count](#hold-to-count) | Hold the game's + or − to keep counting |
 | [Toolkit Menu](#toolkit-menu) | Data check, shortcuts, Hide chat, Settings, Debug |
 | [On phones](#on-phones) | Tooltips, layout, folding |
 
@@ -320,6 +321,8 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 - Grape Juice Vat: the longest grow time that fits under your cap
 - Feed Mill: how much Feed one of each crop makes, in its crop list
 - By the game's seed button: its Seed Display Order and a cog to Farm Settings
+- Height of the "Select Seeds" window, on a wide screen: the game's size (starts here), fit the list, or max (also the
+  gear in its title bar)
 - Seed list order, where the game has the old seed menu: the game's order, grow time, or seeds left
 - Replant: when you tap Harvest All, Plant All is tapped for you 0.6 seconds later *(off)*; the game still asks "Plant
   all seeds?" if you have that on
@@ -379,7 +382,8 @@ In the Sort box, not on the settings page:
 **Where:** item pages, shops and Town, for account unlocks: the Swamp Puzzle's pieces, the Cursed Effigy, and every
 place that opens with an item (House of Cards, Gary's Crushroom, event places such as Santa's Workshop). "How to
 unlock" buttons on a locked place's row in Town, on each "???" row in Explore and Go Fishing (it names the item,
-"How to get the Keyglobe", only once you've looked into it) and on a locked place's own page.
+"How to get the Keyglobe", only once you've looked into it), on a locked place's own page, and in My Cookbook on each
+meal that says "Missing Recipe".
 
 **What you see:** where each part comes from, with links, and your next step with your progress (which quest of a
 questline you're on, whether a shop has it this week, what has to be unlocked first).
@@ -396,6 +400,7 @@ another unlock opens that unlock's own page, with a trail at the top and Back. C
 - In shops (Borgen Mercantile, Borgen's Camp, Flea Market)
 - In Town: a "How to unlock" button on a place that's still locked (e.g. House of Cards)
 - On a "???" place in Explore and Go Fishing, and on a locked place's page: "How to unlock" buttons
+- In My Cookbook: a "How to unlock" button on each missing recipe
 
 **Data:** the Library, buddy.farm (quests) and the pages you open.
 
@@ -606,6 +611,16 @@ Turkey Trot's "Really cheer Buddy on?").
 ("Success!" with OK), Enter presses that button. While any popup is open, Enter
 never presses the button behind it (on its own, the game's Enter pressed Cheer! again and opened another popup).
 Holding Enter down never answers a second popup, and a box to type in keeps its own Enter.
+
+---
+
+## Hold to Count
+
+**Where:** the game's + and − beside an amount box: the Workshop, the Locksmith, the shops, townsfolk mailboxes.
+
+**What you see:** press and hold + or − and the amount keeps going, faster the longer you hold, up to the most you can
+make, open or buy (or down to 1). A tap still changes it by one. Only the number in the box changes: you still press
+the game's own button.
 
 ---
 

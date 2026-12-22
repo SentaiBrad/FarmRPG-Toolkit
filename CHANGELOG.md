@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.64.39 (2026-12-22)
+- Hold to Count (new): press and hold the game's + or − beside an amount box and it keeps going, faster the longer you
+  hold, up to the most you can make, open or buy. A tap still changes it by one.
+- Crop Amounts: the "Select Seeds" window can be taller on a wide screen (the game's size, as tall as the list, or nearly
+  the whole screen). The gear in its title bar picks; it starts at the game's size.
+- Unlock Goals: in My Cookbook, "How to unlock" on each meal that says "Missing Recipe", with where its recipe comes
+  from and how far along you are.
+
 ## 1.64.38 (2026-12-21)
 - With Friendship Gifts switched off, item pages still learn which gifts a townsfolk has had and your friendship level,
   from the mailboxes you open.
