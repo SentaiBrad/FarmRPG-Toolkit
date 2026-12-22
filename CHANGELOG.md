@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.64.35 (2026-12-22)
+- Friendship Gifts: Bumble takes Bouquet of Flowers (1,000 XP) and Heart Container (10,000,000 XP) too, like every
+  other townsfolk.
+- Game data re-read in full from the Library and buddy.farm; nothing else in it changed except four older quests the
+  Debug report now knows.
+
 ## 1.64.34 (2026-12-22)
 - Frozen Fishing: the thermometer and what you caught stay in one place again. The game rebuilt that part of the page,
   so they had gone back to sliding sideways with every catch.
