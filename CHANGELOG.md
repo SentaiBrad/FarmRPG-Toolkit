@@ -1,16 +1,23 @@
 # Changelog
 
-## 1.64.36 (2026-12-22)
+## 1.64.37 (2026-12-21)
+- Event Shop: each item says how many you have against your cap, and how many you'd have after buying once you change
+  the amount, as at the Flea Market.
+- Flea Market: "Corn Prize Bag and more" always names the same container, not whichever came first in the last update.
+- On a phone: "Under cap (0)" at the Locksmith is as tall as the others, and the farm's "Selected Seeds:" fits on one
+  line.
+
+## 1.64.36 (2026-12-21)
 - Flea Market: when pets bring an item too, "Also from" always names the pet that brings it at the lowest level. Which
   pet it named could change with every data update.
 
-## 1.64.35 (2026-12-22)
+## 1.64.35 (2026-12-21)
 - Friendship Gifts: Bumble takes Bouquet of Flowers (1,000 XP) and Heart Container (10,000,000 XP) too, like every
   other townsfolk.
 - Game data re-read in full from the Library and buddy.farm; nothing else in it changed except four older quests the
   Debug report now knows.
 
-## 1.64.34 (2026-12-22)
+## 1.64.34 (2026-12-21)
 - Frozen Fishing: the thermometer and what you caught stay in one place again. The game rebuilt that part of the page,
   so they had gone back to sliding sideways with every catch.
 - Post Office: with every secret password entered, the Toolkit no longer says "0 you haven't entered. Tap one to fill
