@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.36 (2026-12-22)
+- Flea Market: when pets bring an item too, "Also from" always names the pet that brings it at the lowest level. Which
+  pet it named could change with every data update.
+
 ## 1.64.35 (2026-12-22)
 - Friendship Gifts: Bumble takes Bouquet of Flowers (1,000 XP) and Heart Container (10,000,000 XP) too, like every
   other townsfolk.
