@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.64.34 (2026-12-22)
+- Frozen Fishing: the thermometer and what you caught stay in one place again. The game rebuilt that part of the page,
+  so they had gone back to sliding sideways with every catch.
+- Post Office: with every secret password entered, the Toolkit no longer says "0 you haven't entered. Tap one to fill
+  it in:" over an empty list.
+- The Debug report lists shops and buildings that are new on Town or Home (after about a week of learning what's there),
+  and Help Requests the Toolkit's data doesn't have yet.
+- Game data brought up to date from the Library and buddy.farm: how to unlock Small Spring, Apple Bobbing and Santa's
+  Coal Mine, one new item (Pack of Warm Socks) and 13 new quests. The event's new frozen items aren't in either source
+  yet.
+
 ## 1.64.33 (2026-12-21)
 - Toolkit Menu: "Hide chat" on a wide screen. It hides the game's chat beside the page, so the page takes the whole
   width; the same row then says "Show chat". It's remembered. A phone keeps the game's own chat button.
