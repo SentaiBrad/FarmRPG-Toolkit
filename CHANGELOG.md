@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.33 (2026-12-21)
+- Toolkit Menu: "Hide chat" on a wide screen. It hides the game's chat beside the page, so the page takes the whole
+  width; the same row then says "Show chat". It's remembered. A phone keeps the game's own chat button.
+
 ## 1.64.32 (2026-12-21)
 - Crop Amounts: a Replant option (off to begin with). With it on, tapping Harvest All on your farm taps Plant All for
   you 0.6 seconds later. If the game asks "Plant all seeds?", you still answer it. It does nothing unless you tap
