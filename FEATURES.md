@@ -44,7 +44,7 @@ Each feature below has the same parts:
 | [Compact Buttons](#compact-buttons) | Shorter game buttons on a wide screen |
 | [buddy.farm Links](#buddyfarm-links) | buddy.farm for every place, quest, pet and townsfolk |
 | [Enter for Yes](#enter-for-yes) | Enter presses Yes in the game's Yes / Cancel popups, and OK |
-| [Toolkit Menu](#toolkit-menu) | Data check, shortcuts, Settings, Debug |
+| [Toolkit Menu](#toolkit-menu) | Data check, shortcuts, Hide chat, Settings, Debug |
 | [On phones](#on-phones) | Tooltips, layout, folding |
 
 ---
@@ -208,12 +208,13 @@ Nothing is eaten before that tap.
 
 ## Flea Market
 
-**Where:** the Flea Market, Borgen's Camp, Borgen Mercantile.
+**Where:** the Flea Market, Borgen's Camp, Borgen Mercantile, the Event Shop.
 
 **What you see:**
 - Bundles first, with what's inside and what that would cost bought one by one.
 - The hourly items say where else they come from, hardest to get elsewhere first, with drop odds per AP or Large Net
-  for your perks; an arrow marks a row moved from the game's order.
+  for your perks; an arrow marks a row moved from the game's order. When pets bring it, the one that does at the
+  lowest level is named.
 - How many of each you have, and after you change the amount, how many you'd have after buying (with a warning
   before your cap).
 
@@ -227,7 +228,7 @@ each thing on sale now that wasn't there the last time you looked, until the sho
 - Hourly items: how else to get them, hardest first
 - Odds per AP and per Large Net, with your perks (off: per catch or explore)
 - How many of each you have (and after buying, once you change the amount)
-- The same counts at Borgen's Camp and Borgen Mercantile
+- The same counts at Borgen's Camp, Borgen Mercantile and the Event Shop
 - Reminder: the hourly items changed (off until you choose: in the game, a system notification, with a voice if you
   like), at the top of every hour; it goes by the clock and makes no requests to the game
 
@@ -307,6 +308,8 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
   it shows before you harvest), and the crop's mastery.
 - **Grape Juice Vat:** the crop with the longest grow time that fits under your cap.
 - **Feed Mill:** how much Feed one of each crop makes.
+- **Replant** (off until you switch it on): your own tap on the game's Harvest All presses its Plant All too, a moment
+  later. Nothing is pressed unless you harvest.
 - **A reminder when your crops are grown** (off until you choose): in the game, or a system notification, with a
   voice if you like. The times are the game's own from the last time the farm was open; tapping it opens the farm.
 
@@ -316,7 +319,11 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 - Grow times with your perks (in the seed list, and on the farm's line)
 - Grape Juice Vat: the longest grow time that fits under your cap
 - Feed Mill: how much Feed one of each crop makes, in its crop list
-- Seed list order: the game's order, grow time, or seeds left
+- By the game's seed button: its Seed Display Order and a cog to Farm Settings
+- Seed list order, where the game has the old seed menu: the game's order, grow time, or seeds left
+- Replant: when you tap Harvest All, Plant All is tapped for you 0.6 seconds later *(off)*; the game still asks "Plant
+  all seeds?" if you have that on
+- Reminder: crops grown *(off)*
 
 **Data:** the farm page itself (grow times), the Library (perks), your counts read when the page opens.
 
@@ -335,7 +342,11 @@ are the game's own, only in another order.
 window): each hides the items whose button says that, Favorite Items too. Both are off to begin with, remembered,
 and on the settings page too.
 
-**Settings (in the box, not on the settings page):**
+**Settings:**
+- Hide items that say "Inv Full" *(off)*
+- Hide items that say "Missing Res" *(off)*
+
+In the Sort box, not on the settings page:
 - Lowest first or highest first
 - Sort Favorite Items too (off: they keep the game's order, which you set with its "Adjust Order")
 - Ones you can craft now first
@@ -606,6 +617,8 @@ Holding Enter down never answers a second popup, and a box to type in keeps its 
 - **Data check:** pages to open so the Toolkit's numbers are current (your perks, Mastery, Help Requests, Townsfolk
   of the Day...), with links. The bar shows how many.
 - **Shortcuts:** game pages you choose. A shop that's closed right now is greyed with "Closed"; it still opens.
+- **Hide chat** (on a wide screen): hides the game's chat beside the page, so the page takes the whole width.
+  Remembered; "Show chat" brings it back.
 - **Settings** and **Debug** (a report to copy when something looks wrong).
 - **Home:** while "Go into Town" says the game's "NEW POLL", it names the new poll, "NEW POLL (Favorite Thanksgiving
   dish?)", and goes straight to it; with several, "NEW POLL (2 polls)" goes to the Polls page. Just "NEW POLL" on a
@@ -614,6 +627,7 @@ Holding Enter down never answers a second popup, and a box to type in keeps its 
 
 **Settings:**
 - Data check
+- On a phone: a Toolkit button in the game's bottom bar, beside Home and Meals
 - Home: the game's "NEW POLL" names the poll (or how many) and goes straight to it
 - Row height in the menu, on a wide screen: 44px (the game's size), 40px, 36px, or 32px with smaller text
   (starts at 40px)
@@ -624,7 +638,7 @@ Holding Enter down never answers a second popup, and a box to type in keeps its 
   cap, and the camp one when it opens, or each at a time you set on your own clock
 - Shortcuts: Mastery *(off)*, Help Requests, Friendship Levels *(off)*, Temple of Reward *(off)*, Locksmith *(off)*,
   Flea Market *(off)*, Borgen's Camp *(off)*, Borgen Mercantile *(off)*
-- Toolkit: Settings, Debug (on while the Toolkit is being tested)
+- Toolkit: Settings, Hide or show chat, Debug (on while the Toolkit is being tested)
 
 ---
 

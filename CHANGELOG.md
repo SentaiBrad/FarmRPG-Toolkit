@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.64.38 (2026-12-21)
+- With Friendship Gifts switched off, item pages still learn which gifts a townsfolk has had and your friendship level,
+  from the mailboxes you open.
+- Hide chat: switching the Toolkit Menu off brings the game's chat back at once; it stayed hidden until a reload.
+- Post Office: an item's button fades while it says "Collecting…".
+- The mines: the gear on the count card is no longer cut off at the top on a computer.
+- Temple: "1 crop to go", not "1 crops to go".
+- Shared parts moved out of single features into the Toolkit's core; nothing else looks or works differently.
+
 ## 1.64.37 (2026-12-21)
 - Event Shop: each item says how many you have against your cap, and how many you'd have after buying once you change
   the amount, as at the Flea Market.
@@ -25,8 +34,7 @@
 - The Debug report lists shops and buildings that are new on Town or Home (after about a week of learning what's there),
   and Help Requests the Toolkit's data doesn't have yet.
 - Game data brought up to date from the Library and buddy.farm: how to unlock Small Spring, Apple Bobbing and Santa's
-  Coal Mine, one new item (Pack of Warm Socks) and 13 new quests. The event's new frozen items aren't in either source
-  yet.
+  Coal Mine, one new item (Pack of Warm Socks) and 13 new quests.
 
 ## 1.64.33 (2026-12-21)
 - Toolkit Menu: "Hide chat" on a wide screen. It hides the game's chat beside the page, so the page takes the whole

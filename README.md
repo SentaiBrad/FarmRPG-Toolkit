@@ -74,8 +74,9 @@ Each one links to its full description in **[FEATURES.md](FEATURES.md)**. What c
 
 ## Respectful of the game and its server
 
-- **It never plays for you.** Nothing runs on its own. The one button that acts for you, "Sell Unlocked Fish from
-  (a place)", asks first, then uses the game's own sale.
+- **It never plays for you.** Nothing runs on its own. A few buttons do a small job for one tap of yours, always with
+  the game's own actions: selling a fishing spot's unlocked fish (it asks first), collecting one item from your mailbox,
+  crafting what Quick Craft is out of and, only if you switch it on, Plant All after your own Harvest All.
 - **Light on the server.** Nothing runs on a timer, and most features fetch nothing: they use the pages you open and
   the game's own replies as you play.
 - **Gold perks stay worth buying.** Features help players without a perk but never replace it.
