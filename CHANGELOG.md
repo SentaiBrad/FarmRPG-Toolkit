@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.64.40 (2026-12-22)
+- The farm: an icon by the seed button picks how your crops are shown: Full (4 plots to a row), Middle (8), Small (11, on
+  a wide screen) or Condensed. It only changes what you see, and it's remembered. It starts as the game has it. With the
+  game's Farm Settings on Condensed, all of them are there.
+- Item pages on a phone: the card under an item is much smaller. Its sections start folded to one line that names what's
+  in them; tap one to open it. The item's picture is smaller, beside its description (an option in Item Uses).
+- The farm's plots are counted on the game's Condensed setting too.
+
 ## 1.64.39 (2026-12-22)
 - Hold to Count (new): press and hold the game's + or − beside an amount box and it keeps going, faster the longer you
   hold, up to the most you can make, open or buy. A tap still changes it by one.

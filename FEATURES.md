@@ -111,10 +111,12 @@ open it, and in the background only when something changed.
   item either, it says what's short.
 
 Nothing the game's own page already shows (Givable, Sell Price, Temple of Reward, Cooking Use) is repeated. Tap a
-section's name to fold it on every item. Each place links to its page in the game.
+section's name to fold it on every item. Each place links to its page in the game. On a phone the sections start
+folded to one line that names what's in them, and the item's picture sits beside its description, smaller.
 
 **Settings:**
 - When Quick Craft is out of one or two items: a button that crafts them right there
+- On a phone: the item's picture smaller, beside its description
 
 **Data:** buddy.farm (read the first time you open an item, kept a week) and the Library. Your Museum is read once,
 the first time an item page needs it, then kept current from the counts the Toolkit already reads.
@@ -307,6 +309,9 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 - **A line under the seed menu:** about how many the planting gives with your perks and meals, how long it takes,
   your count against your cap (with a warning when some would go over, counting what's already on the field, so
   it shows before you harvest), and the crop's mastery.
+- **How your crops are shown:** an icon by the seed button (on a phone, on the Toolkit's line under it) picks Full (4
+  plots to a row), Middle (8), Small (11, on a wide screen) or Condensed (one box per crop). Only what you see changes.
+  With the game's Farm Settings on Full, Condensed is picked there.
 - **Grape Juice Vat:** the crop with the longest grow time that fits under your cap.
 - **Feed Mill:** how much Feed one of each crop makes.
 - **Replant** (off until you switch it on): your own tap on the game's Harvest All presses its Plant All too, a moment
@@ -321,6 +326,8 @@ added as you play, with Mushroom Stew's +10% while it runs; no requests are made
 - Grape Juice Vat: the longest grow time that fits under your cap
 - Feed Mill: how much Feed one of each crop makes, in its crop list
 - By the game's seed button: its Seed Display Order and a cog to Farm Settings
+- On the farm: an icon to pick how your crops are shown
+- How your crops are shown: as in the game's Farm Settings (starts here), Full, Middle, Small or Condensed
 - Height of the "Select Seeds" window, on a wide screen: the game's size (starts here), fit the list, or max (also the
   gear in its title bar)
 - Seed list order, where the game has the old seed menu: the game's order, grow time, or seeds left
@@ -661,5 +668,5 @@ the game's own button.
 
 - **Tooltips:** tap or hold the Toolkit's dotted text to see its tooltip; hold a link or button that has one. Tap again,
   tap elsewhere or scroll to close it.
-- **Layout:** nothing the Toolkit adds runs off the screen. Item cards list one use or source per line.
+- **Layout:** nothing the Toolkit adds runs off the screen. Item cards start folded to a line per section.
 - **Folding:** sections you fold (item cards, Friendship rows) stay folded, on every page.
