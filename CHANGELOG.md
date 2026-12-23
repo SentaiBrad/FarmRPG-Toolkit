@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.64.41 (2026-12-22)
+- Locksmith Rewards: what a container gives uses the row's whole width, up to the Open button. A short list such as
+  Medium Chest 01's was folded into "+ 2 more" with the row empty beside it.
+
 ## 1.64.40 (2026-12-22)
 - The farm: an icon by the seed button picks how your crops are shown: Full (4 plots to a row), Middle (8), Small (11, on
   a wide screen) or Condensed. It only changes what you see, and it's remembered. It starts as the game has it. With the
