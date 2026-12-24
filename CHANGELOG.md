@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.64.42 (2026-12-23)
+- Item Uses: "Where to get it" now has the crop and seasonal drops that were missing, 48 items in all, from the Library
+  with its months: Cotton Candy and Mini Marshmallows from Cotton Seeds (Dec), Dasher from Corn Seeds (Dec), the frozen
+  crops, Easter eggs, Pine Cone from Pine Seeds and more.
+
 ## 1.64.41 (2026-12-22)
 - Locksmith Rewards: what a container gives uses the row's whole width, up to the Open button. A short list such as
   Medium Chest 01's was folded into "+ 2 more" with the row empty beside it.
