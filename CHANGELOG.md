@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.64.43 (2026-12-24)
+- Fixed: the Workshop jumped after a craft while "Inv Full" or "Missing Res" items were hidden: the craft hid more rows
+  above you, and everything moved up by their height. The item you tapped now stays where it was on the screen (when it's
+  hidden itself, the one above it does). The same for every page with a list the game draws again after you do something.
+
 ## 1.64.42 (2026-12-23)
 - Item Uses: "Where to get it" now has the crop and seasonal drops that were missing, 48 items in all, from the Library
   with its months: Cotton Candy and Mini Marshmallows from Cotton Seeds (Dec), Dasher from Corn Seeds (Dec), the frozen
