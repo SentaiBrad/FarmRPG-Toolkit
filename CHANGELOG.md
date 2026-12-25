@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.64.45 (2026-12-25)
+- Every shop now has the same marks on its items, not only the ones the Toolkit knew by name: how many you have (and after
+  buying), what a container holds, "New", and which unlock an item is for. New with them: Cecil's Curios, the Country
+  Store and the Soap Shop, and any shop the game adds.
+- Items you can't buy right now ("Max Bought", "Inv Full", or a price you can't pay) are marked too.
+- Fixed: something you couldn't afford last time was tagged "New" once you could. (The "New" tags start fresh once.)
+
 ## 1.64.44 (2026-12-25)
 - Event Shop, whatever the event sells: each item says where else it comes from ("Also from: ...", as at the Flea Market),
   what it does (meals and quest items) and what it's used for: your open Help Requests that want it, with how many you

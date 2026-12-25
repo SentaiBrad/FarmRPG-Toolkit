@@ -211,7 +211,8 @@ Nothing is eaten before that tap.
 
 ## Flea Market
 
-**Where:** the Flea Market, Borgen's Camp, Borgen Mercantile, the Event Shop.
+**Where:** the Flea Market, and your counts in every other shop (Borgen's Camp, Borgen Mercantile, Cecil's Curios, the
+Country Store, the Event Shop, the Soap Shop).
 
 **What you see:**
 - Bundles first, with what's inside and what that would cost bought one by one.
@@ -234,7 +235,7 @@ each thing on sale now that wasn't there the last time you looked, until the sho
 - Hourly items: how else to get them, hardest first
 - Odds per AP and per Large Net, with your perks (off: per catch or explore)
 - How many of each you have (and after buying, once you change the amount)
-- The same counts at Borgen's Camp, Borgen Mercantile and the Event Shop
+- The same counts in every other shop
 - In the Event Shop: where else each item comes from, what it does and what it's used for
 - Reminder: the hourly items changed (off until you choose: in the game, a system notification, with a voice if you
   like), at the top of every hour; it goes by the clock and makes no requests to the game
@@ -408,7 +409,7 @@ another unlock opens that unlock's own page, with a trail at the top and Back. C
 - Full next steps (off: just where each part comes from, with links)
 - On the goal's item page (e.g. Swamp Puzzle)
 - On a part's item page (e.g. Piece 04)
-- In shops (Borgen Mercantile, Borgen's Camp, Flea Market, Event Shop)
+- In every shop: which unlock an item on sale is for
 - In Town: a "How to unlock" button on a place that's still locked (e.g. House of Cards)
 - On a "???" place in Explore and Go Fishing, and on a locked place's page: "How to unlock" buttons
 - In My Cookbook: a "How to unlock" button on each missing recipe
