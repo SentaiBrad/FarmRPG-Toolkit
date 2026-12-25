@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.64.44 (2026-12-25)
+- Event Shop, whatever the event sells: each item says where else it comes from ("Also from: ...", as at the Flea Market),
+  what it does (meals and quest items) and what it's used for: your open Help Requests that want it, with how many you
+  have, crafts, meals, farm buildings and who loves it as a gift. An option under Flea Market, on.
+- Event Shop: an item that's part of an unlock says which one, as in the other shops.
+- Void Bag 01, in every shop that sells it: what it gives, in the Library's words.
+
 ## 1.64.43 (2026-12-24)
 - Fixed: the Workshop jumped after a craft while "Inv Full" or "Missing Res" items were hidden: the craft hid more rows
   above you, and everything moved up by their height. The item you tapped now stays where it was on the screen (when it's
