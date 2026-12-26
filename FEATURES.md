@@ -41,6 +41,7 @@ Each feature below has the same parts:
 | [Wishing Well](#wishing-well) | What a toss can give, and the chances |
 | [Help Requests](#help-requests) | What each request still needs, on the list |
 | [Place Counts](#place-counts) | Your counts of what a place gives, while you explore, fish or mine |
+| [Event Marks](#event-marks) | What's only here for an event, and when it goes |
 | [Compact Buttons](#compact-buttons) | Shorter game buttons on a wide screen |
 | [buddy.farm Links](#buddyfarm-links) | buddy.farm for every place, quest, pet and townsfolk |
 | [Enter for Yes](#enter-for-yes) | Enter presses Yes in the game's Yes / Cancel popups, and OK |
@@ -574,6 +575,26 @@ sold…" then shows as the game's note at the top, which goes away by itself.
 time you visit a place, the first time each game day, or when you find something not on its list (an event item).
 Your counts: your inventory, read when you open the place and 10 seconds after you stop exploring, fishing or mining; in
 between, the game's own replies.
+
+---
+
+## Event Marks
+
+**Where:** Explore, Go Fishing, the Mines, Home, Town, the Event Shop, My Kitchen, My Cookbook, the farm, the count cards
+and an event item's page.
+
+**What you see:** the game's event leaf on anything that's only here for a while, with when it goes:
+- "until Jan 3": the day the game's update post gives it.
+- "event ends Dec 31": the post starts it with the event but gives it no day of its own.
+- "Dec", "Dec-Jan": the Library's months, for an item no post dates.
+
+The tooltip has the post's own words. On a phone's picture cards only the leaf shows. On the farm, the line under the seed
+menu names the event items that seed can drop.
+
+**Settings:** each place on its own: places, Home and Town, the kitchen, the farm, the count cards, item pages.
+
+**Data:** the game's update posts, read once when there's a new one (or when you open that page), and the Library's
+Seasonal Items.
 
 ---
 

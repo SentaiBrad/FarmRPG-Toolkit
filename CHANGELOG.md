@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.65.0 (2026-12-26)
+- Event Marks (new): anything that's only here for an event has the game's event leaf, with when it goes.
+  - Places on Explore and the Mines (Santa's Workshop "until Jan 3"), Home's and Town's event rows, and the Event Shop.
+  - My Kitchen's meal list and My Cookbook; on the farm, the event items the seed you pick can drop; event items on the
+    count cards while you explore, fish and mine; and an event item's own page.
+  - The dates are the game's own, from its update posts, read by itself once when there's a new post. When a post gives
+    something no day of its own it says when the event ends; an item no post dates shows the Library's months.
+
 ## 1.64.45 (2026-12-25)
 - Every shop now has the same marks on its items, not only the ones the Toolkit knew by name: how many you have (and after
   buying), what a container holds, "New", and which unlock an item is for. New with them: Cecil's Curios, the Country
