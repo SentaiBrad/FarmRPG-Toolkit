@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.65.1 (2026-12-26)
+- The Workshop is faster: "Inv Full" and "Missing Res" only change the rows they're about instead of drawing every feature
+  again, and the Toolkit adds about half the wait it did when the game draws the page again after a craft.
+- Every page gets some of it: the Toolkit looks at a page again only when something on it changed, and a chat message no
+  longer wakes it.
+
 ## 1.65.0 (2026-12-26)
 - Event Marks (new): anything that's only here for an event has the game's event leaf, with when it goes.
   - Places on Explore and the Mines (Santa's Workshop "until Jan 3"), Home's and Town's event rows, and the Event Shop.
