@@ -666,8 +666,8 @@ the game's own button.
 - **Data check:** pages to open so the Toolkit's numbers are current (your perks, Mastery, Help Requests, Townsfolk
   of the Day...), with links. The bar shows how many.
 - **Shortcuts:** game pages you choose. A shop that's closed right now is greyed with "Closed"; it still opens.
-- **Hide chat** (on a wide screen): hides the game's chat beside the page, so the page takes the whole width.
-  Remembered; "Show chat" brings it back.
+- **Hide chat** (on a wide screen): the chat icon after Home and Meals in the game's bottom bar, or "Hide chat" in this
+  menu, hides the game's chat beside the page, so the page takes the whole width. Remembered; tap again to bring it back.
 - **Settings** and **Debug** (a report to copy when something looks wrong).
 - **Home:** while "Go into Town" says the game's "NEW POLL", it names the new poll, "NEW POLL (Favorite Thanksgiving
   dish?)", and goes straight to it; with several, "NEW POLL (2 polls)" goes to the Polls page. Just "NEW POLL" on a

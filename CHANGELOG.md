@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.65.3 (2026-12-26)
+- Hide chat on a wide screen has its own icon: the game's chat icon from the phone, last in the bottom bar after Home and
+  Meals. Tap it to hide the chat beside the page, tap it again to bring it back. "Hide chat" in the Toolkit menu stays.
+
 ## 1.65.2 (2026-12-26)
 - Workshop: Mastery is only added to the rows you can see. A row hidden by "Inv Full" or "Missing Res" gets its count the
   moment you show it.
