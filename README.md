@@ -53,10 +53,12 @@ off: **My Settings > FarmRPG Toolkit**, or the **Toolkit** bar (the compass) at 
   [which meals you have active](FEATURES.md#meal-reminders), [mastery progress](FEATURES.md#mastery).
 - **Exploring, fishing and mining:** [your inventory of everything that drops in a place](FEATURES.md#place-counts),
   [the next reward floor in each mine](FEATURES.md#mining),
-  [smaller buttons on a wide screen](FEATURES.md#compact-buttons).
+  [smaller buttons on a wide screen](FEATURES.md#compact-buttons),
+  [which choice to press for a Redbrook Adventure's ending](FEATURES.md#adventure-guide).
 - **Items and shops:** [what an item is used for and where to get it](FEATURES.md#item-uses),
   [what's inside your Locksmith containers](FEATURES.md#locksmith-rewards),
-  [other ways to get Flea Market items](FEATURES.md#flea-market),
+  [other ways to get Flea Market and Event Shop items](FEATURES.md#flea-market),
+  [sorting the Workshop, and hiding what you can't craft](FEATURES.md#workshop-sort),
   [what the Wishing Well can give for an item](FEATURES.md#wishing-well),
   [pet items over max inventory](FEATURES.md#pet-items).
 - **Townsfolk and progress:** [townsfolk loves, likes and hates, and Friendship XP per gift](FEATURES.md#friendship-gifts),
@@ -65,8 +67,10 @@ off: **My Settings > FarmRPG Toolkit**, or the **Toolkit** bar (the compass) at 
   [Temple of Reward chain progress](FEATURES.md#temple-helper),
   [what the game's secret hints mean](FEATURES.md#library-hints),
   [Schoolhouse quiz answers](FEATURES.md#quiz-answers).
-- **Everywhere:** [buddy.farm links](FEATURES.md#buddyfarm-links),
+- **Everywhere:** [what's only here for an event, and when it goes](FEATURES.md#event-marks),
+  [buddy.farm links](FEATURES.md#buddyfarm-links),
   [Enter to press Yes in popups](FEATURES.md#enter-for-yes),
+  [holding + or − to keep counting](FEATURES.md#hold-to-count),
   [a Toolkit menu with your shortcuts](FEATURES.md#toolkit-menu).
 
 Each one links to its full description in **[FEATURES.md](FEATURES.md)**. What changed in each version:
