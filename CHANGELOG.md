@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.65.2 (2026-12-26)
+- Workshop: Mastery is only added to the rows you can see. A row hidden by "Inv Full" or "Missing Res" gets its count the
+  moment you show it.
+- Less work with each tap and after scrolling: the Toolkit notes only the rows on screen to keep your place, not the
+  whole list.
+
 ## 1.65.1 (2026-12-26)
 - The Workshop is faster: "Inv Full" and "Missing Res" only change the rows they're about instead of drawing every feature
   again, and the Toolkit adds about half the wait it did when the game draws the page again after a craft.
