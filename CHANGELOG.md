@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.65.4 (2026-12-28)
+- Fixed: an event's Friendship and Mastery bonuses stopped counting in the Toolkit's gift XP, level previews and mastery
+  when the game posted another update while the event was still on, as on December 28. They now count for as long as the
+  event's own post says it runs.
+
 ## 1.65.3 (2026-12-26)
 - Hide chat on a wide screen has its own icon: the game's chat icon from the phone, last in the bottom bar after Home and
   Meals. Tap it to hide the chat beside the page, tap it again to bring it back. "Hide chat" in the Toolkit menu stays.
