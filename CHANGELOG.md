@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.65.5 (2027-01-01)
+- Game data brought up to date from the Library and buddy.farm for January's update: Frozen Potato (from Potato Seeds,
+  January and February), what Frozen Chest 04 gives, Super Pet Treat, Ice Skates, Theme Voucher, Figure Skating Buddy Doll,
+  and the new Help Requests.
+
 ## 1.65.4 (2026-12-28)
 - Fixed: an event's Friendship and Mastery bonuses stopped counting in the Toolkit's gift XP, level previews and mastery
   when the game posted another update while the event was still on, as on December 28. They now count for as long as the
