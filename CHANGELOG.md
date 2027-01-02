@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.65.6 (2027-01-01)
+- Fixed: at the Locksmith, containers that give only one or two things (Box of Holiday Cakes, Event Token Purse and 18 more)
+  still had the old layout. What they give now lines up beside the game's own lines, like every other container.
+
 ## 1.65.5 (2027-01-01)
 - Game data brought up to date from the Library and buddy.farm for January's update: Frozen Potato (from Potato Seeds,
   January and February), what Frozen Chest 04 gives, Super Pet Treat, Ice Skates, Theme Voucher, Figure Skating Buddy Doll,
